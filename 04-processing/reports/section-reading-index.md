@@ -88,3 +88,18 @@
 | [第 21 章 · 画报出版社](../../chapters/sections/21.md#21-newspaper-publishers) | 两种大幅照片/跨页编法分列，图 21.25 仍属前节《注视》，不归画报。 |
 | [第 28 章 · 工业设计与企业委托](../../chapters/sections/28.md#28-industrial-consulting) | 电话设计用反馈和工程协作解释；冷点冰箱区分初次重做与年度改款。 |
 | [第 35 章 · 月份牌广告](../../chapters/sections/35.md#35-calendar-advertising) | 区分画师和工作室、画法和印刷、广告委托和市场效果，补回图 35.06 的章内图位。 |
+
+<a id="nineteen-object-readings"></a>
+
+## 单件作品对读：图面、图注与正文
+
+这轮在六章逐件回核 **19 件图版案例**。版面所见、图注的姓名与日期，以及正文给出的工艺、用途或推断分列。原有 5,000 个知识元不变；未将图号或对读记录当成新的知识元。
+
+| 回原小节 | 本次厘清的区别 |
+|---|---|
+| [第 2 章 · 腓尼基段旁的三件图版](../../chapters/sections/02.md#object-read-phoenicia) | 吕底亚币、雅典浮雕、阿希雷姆石棺属于三个对象；照片、所描绘的对象、正文借图作比较也不是同一证据。 |
+| [第 7 章 · 三种书页](../../chapters/sections/07.md#object-read-three-book-pages) | 玛雅古抄本、双语编纂著作的临摹本、1540 年印本，各有不同的图文秩序与制作背景。 |
+| [第 14 章 · 两件新西兰出版物封面](../../chapters/sections/14.md#object-read-new-zealand-periodicals) | 图像与刊名怎样分配阅读层级；馆藏声明不能替换出版署名。 |
+| [第 22 章 · 四件装饰艺术图版](../../chapters/sections/22.md#object-read-paris-design) | 1919 年橱柜不是因邻近 1925 年展馆照片就成了同届展品；花瓶也不是吸烟室照片。 |
+| [第 26 章 · 器皿](../../chapters/sections/26.md#object-read-finland-glass-tableware) · [座具](../../chapters/sections/26.md#object-read-aalto-moulding) | 艾诺、阿尔瓦、斯内尔曼的东西分件著录；拜米欧 41 号、51 号与悬臂原型不并成一件。 |
+| [第 36 章 · 明信片、诗集、乐谱](../../chapters/sections/36.md#object-read-japan-three-media) | 图 36.03 是谢野晶子诗集封面，不是《晨星》封面；图 36.02 的摄影署名不当设计署名，36.04 的馆藏号不当年份。 |
