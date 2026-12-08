@@ -5,10 +5,10 @@
     "chapters": 37,
     "chapter_pdf_pages": 1573,
     "by_status": {
-      "visually_confirmed": 31,
+      "visually_confirmed": 33,
       "caption_indexed": 645,
-      "body_reference_only": 34,
-      "sequence_gap_unconfirmed": 3
+      "body_reference_only": 33,
+      "sequence_gap_unconfirmed": 2
     },
     "all_observed_or_gap_rows": 713,
     "chapter_crosswalks": 37,
@@ -13516,14 +13516,21 @@
         },
         {
           "figure_id": "31.10",
-          "status": "sequence_gap_unconfirmed",
-          "caption_pdf_page": null,
-          "caption_print_page": null,
+          "status": "visually_confirmed",
+          "caption_pdf_page": 43,
+          "caption_print_page": 663,
           "body_reference_pdf_pages": [],
-          "caption_candidates": [],
+          "caption_candidates": [
+            {
+              "pdf_page": 43,
+              "signals": [
+                "caption_visual:左上"
+              ]
+            }
+          ],
           "public_image_included": false,
-          "visual_position": null,
-          "editorial_note": null,
+          "visual_position": "左上",
+          "editorial_note": "《徒步旅行》1935 年封面，跨栏与右栏下个小节相邻。只定位，不公开图档。",
           "markdown_anchor": "fig-31-10"
         },
         {
@@ -13550,16 +13557,23 @@
         },
         {
           "figure_id": "31.12",
-          "status": "body_reference_only",
-          "caption_pdf_page": null,
-          "caption_print_page": null,
+          "status": "visually_confirmed",
+          "caption_pdf_page": 50,
+          "caption_print_page": 670,
           "body_reference_pdf_pages": [
             50
           ],
-          "caption_candidates": [],
+          "caption_candidates": [
+            {
+              "pdf_page": 50,
+              "signals": [
+                "caption_visual:右上"
+              ]
+            }
+          ],
           "public_image_included": false,
-          "visual_position": null,
-          "editorial_note": null,
+          "visual_position": "右上",
+          "editorial_note": "1939 年纽约世界博览会澳大利亚馆，图片位于新西兰标题之前。只定位，不公开图档。",
           "markdown_anchor": "fig-31-12"
         },
         {
