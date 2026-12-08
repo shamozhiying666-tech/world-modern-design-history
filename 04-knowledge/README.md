@@ -1,10 +1,10 @@
 # 知识卡
 
-按章导航；每个对象只有一张主卡。当前为第1–2章当前 13 张，不代表全部章节的卡片与关系已验收。
+按章导航；每个对象只有一张主卡。目前第 1–2 章合计 23 张，不代表全部章节的卡片与关系已验收。
 
 ## 第 1 章
 
-[章节](../chapters/01.md) · [证据](quality/evidence/ch01.md)
+[章节](../chapters/01.md) · [九列证据](quality/evidence/ch01.md) · [关系候选账](quality/evidence/relations-ch01.md)
 
 - [克里斯蒂安·于恩森·托姆森（Christian Jürgensen Thomsen）](units/persons/christian-jurgensen-thomsen.md) · `person`
 - [奥杜韦石器传统（Oldowan tool tradition）](units/terms/oldowan-tool-tradition.md) · `term`
@@ -15,6 +15,17 @@
 - [勒瓦卢瓦石核整备工序（Levallois prepared-core flaking）](units/procedures/levallois-prepared-core-flaking.md) · `procedure`
 - [岩石艺术（Rock art）](units/terms/rock-art.md) · `term`
 - [绳文早期陶制炊具（Early Jōmon cooking vessel）](units/works/early-jomon-cooking-vessel-5000-bce.md) · `work`
+
+- [能人（Homo habilis）](units/terms/homo-habilis.md) · term
+- [走出非洲理论（Out of Africa theory）](units/concepts/out-of-africa.md) · concept
+- [多地区演化观点（Multiregional evolution hypothesis）](units/concepts/multiregional-evolution.md) · concept
+- [阿舍利石器传统（Acheulean）](units/cultures/acheulean.md) · culture
+- [奥瑞纳文化（Aurignacian）](units/cultures/aurignacian.md) · culture
+- [绳文文化（Jōmon culture）](units/cultures/jomon.md) · culture
+- [阿舍利手斧（图 1.02）（Acheulean handaxe shown in Figure 1.02）](units/works/acheulean-handaxe-figure-1-02.md) · work
+- [兰代尔派克绿岩斧（Langdale Pike greenstone axe）](units/works/langdale-greenstone-axe.md) · work
+- [丹尼尔·威尔逊（Daniel Wilson）](units/persons/daniel-wilson.md) · person
+- [中石器时代（Mesolithic）](units/terms/mesolithic.md) · term
 
 ## 第 2 章
 
