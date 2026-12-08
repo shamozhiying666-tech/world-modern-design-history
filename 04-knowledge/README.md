@@ -1,6 +1,6 @@
 # 知识卡
 
-按章导航；每个对象只有一张主卡。目前第 1–2 章合计 23 张，不代表全部章节的卡片与关系已验收。
+按章导航；每个对象只有一张主卡。目前第 1–2 章合计 29 张，不代表全部章节的卡片与关系已验收。
 
 ## 第 1 章
 
@@ -29,10 +29,16 @@
 
 ## 第 2 章
 
-[章节](../chapters/02.md) · [证据](quality/evidence/ch02.md)
+[章节](../chapters/02.md) · [九列证据](quality/evidence/ch02.md) · [关系候选账](quality/evidence/relations-ch02.md)
 
 - [苏美尔文—阿卡德文双语楔形铭文（Sumerian–Akkadian Bilingual Cuneiform Inscription）](units/archives/sumerian-akkadian-cuneiform-inscription-86-11-286a.md) · `archive`
 - [苏美尔文明（Sumerian Civilization）](units/civilizations/sumerian-civilization.md) · `civilization`
 - [奥贝德文化（Ubaid Culture）](units/cultures/ubaid-culture.md) · `culture`
 - [乌鲁克文化（Uruk Culture）](units/cultures/uruk-culture.md) · `culture`
 - [吕底亚王国（Kingdom of Lydia）](units/political-entities/lydian-kingdom.md) · `political_entity`
+- [文明（本章工作定义）（Civilization as urban social organization）](units/terms/civilization-as-urban-social-organization.md) · `term`
+- [泰勒阿布奥贝德陶碗（图 2.01）（Tell Abr Ubaid bowl (Figure 2.01)）](units/works/tell-abr-ubaid-bowl-figure-2-01.md) · `work`
+- [陶轮（Potter’s wheel）](units/terms/potters-wheel.md) · `term`
+- [楔形文字（Cuneiform）](units/terms/cuneiform.md) · `term`
+- [苏美尔圆柱印章（图 2.03）（Sumerian cylinder seal (Figure 2.03)）](units/works/sumerian-cylinder-seal-1999-325-4.md) · `work`
+- [吕底亚金币（图 2.04）（Lydian gold coin (Figure 2.04)）](units/works/lydian-gold-coin-26-59-2.md) · `work`
