@@ -5,9 +5,9 @@
     "chapters": 37,
     "chapter_pdf_pages": 1573,
     "by_status": {
-      "visually_confirmed": 30,
+      "visually_confirmed": 31,
       "caption_indexed": 645,
-      "body_reference_only": 35,
+      "body_reference_only": 34,
       "sequence_gap_unconfirmed": 3
     },
     "all_observed_or_gap_rows": 713,
@@ -2664,7 +2664,9 @@
           "status": "caption_indexed",
           "caption_pdf_page": 13,
           "caption_print_page": 239,
-          "body_reference_pdf_pages": [],
+          "body_reference_pdf_pages": [
+            12
+          ],
           "caption_candidates": [
             {
               "pdf_page": 13,
@@ -2674,8 +2676,8 @@
             }
           ],
           "public_image_included": false,
-          "visual_position": null,
-          "editorial_note": null,
+          "visual_position": "左上",
+          "editorial_note": "正文指向见印刷 238 右栏末，图版在下一页左上。",
           "markdown_anchor": "fig-09-05"
         },
         {
@@ -2740,7 +2742,7 @@
             }
           ],
           "public_image_included": false,
-          "visual_position": null,
+          "visual_position": "同页左下",
           "editorial_note": null,
           "markdown_anchor": "fig-09-08"
         },
@@ -2762,7 +2764,7 @@
             }
           ],
           "public_image_included": false,
-          "visual_position": null,
+          "visual_position": "同页右上",
           "editorial_note": null,
           "markdown_anchor": "fig-09-09"
         },
@@ -5840,16 +5842,23 @@
         },
         {
           "figure_id": "16.11",
-          "status": "body_reference_only",
-          "caption_pdf_page": null,
-          "caption_print_page": null,
+          "status": "visually_confirmed",
+          "caption_pdf_page": 19,
+          "caption_print_page": 519,
           "body_reference_pdf_pages": [
             19
           ],
-          "caption_candidates": [],
+          "caption_candidates": [
+            {
+              "pdf_page": 19,
+              "signals": [
+                "caption_visual:左下"
+              ]
+            }
+          ],
           "public_image_included": false,
-          "visual_position": null,
-          "editorial_note": null,
+          "visual_position": "左下",
+          "editorial_note": "目核为 1914 年三宝垄殖民地博览会海报，明确图位；未核实可公开再版。",
           "markdown_anchor": "fig-16-11"
         },
         {
