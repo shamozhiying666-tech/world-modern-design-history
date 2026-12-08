@@ -1,3 +1,15 @@
-# 本地图档
+# 离线图档与授权
 
-仅收已核实许可的摄影文件；不附教材原扫描。
+这些许可只涉及照片或公开馆藏资产，不涵盖整页扫描或教材正文。未裁图、未改变图像数据；部分公开 JPEG 的非图像嵌入元数据去除。
+
+| 图号 | 本地文件 | 署名 | 许可 | 来源与原书对应关系 | SHA-256 |
+|---|---|---|---|---|---|
+| 2.04 | [figure-02-04-lydian-gold.jpg](figure-02-04-lydian-gold.jpg) | 大都会艺术博物馆 26.59.2 | [馆藏开放图，Public Domain](https://creativecommons.org/publicdomain/mark/1.0/) | [来源](https://www.metmuseum.org/art/collection/search/252454)；同一藏品的公开照片，不称原书用照 | `f309989eaf685af6c503421307377619b5dfc2a47bcf5f3c39d5c8a49ad7d482` |
+| 2.02 | [figure-02-02-bilingual-cuneiform.jpg](figure-02-02-bilingual-cuneiform.jpg) | 大都会艺术博物馆 86.11.286a | [馆藏开放图，Public Domain](https://creativecommons.org/publicdomain/mark/1.0/) | [来源](https://www.metmuseum.org/art/collection/search/321910)；同一藏品的公开照片，不称原书用照 | `62215aed3589d8758f69bac7f7be858ae713113d735215089da7343bdc1af56c` |
+| 1.02 | [figure-01-02-acheulean-handaxe.jpg](figure-01-02-acheulean-handaxe.jpg) | Didier Descouens | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [来源](https://commons.wikimedia.org/wiki/File:Biface_Cintegabelle_MHNT_PRE_2009.0.201.1_V2.jpg)；与原书同照片，来源站缩略版本 | `7762fd1a620674aa86f3e0b94e3ae7833d1a322ee0706fa8fc3b586c7898ae05` |
+| 1.03 | [figure-01-03-aurignacian-scraper.jpg](figure-01-03-aurignacian-scraper.jpg) | Didier Descouens | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [来源](https://commons.wikimedia.org/wiki/File:Grattoir_%C3%A0_museau_plat_sur_lame_LARTET.jpg)；与原书同照片，来源站缩略版本 | `e89a4861c39ef4eae2729243a7bf89abad6f298a9e100b476b989b1e6fa96bcd` |
+| 1.01 | [figure-01-01-oldowan-chopper.jpg](figure-01-01-oldowan-chopper.jpg) | Didier Descouens | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [来源](https://commons.wikimedia.org/wiki/File:Pierre_taill%C3%A9e_Melka_Kunture_%C3%89thiopie_fond.jpg)；与原书同照片，来源站缩略版本 | `a8ed69b618c8c81371d40e67d60997d0ece612b75db9e2f88e29dd9845d4dff0` |
+| 26.06 | [figure-26-06-husqvarna.jpg](figure-26-06-husqvarna.jpg) | Alf van Beem | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | [来源](https://commons.wikimedia.org/wiki/File:1938_Husqvarna_motorcycle_pic1_Teknikens_och_Sj%C3%B6fartens_hus,_Science_and_Maritime_House.JPG)；原书灰阶图的彩色源照 | `39563e1e708e641da9664734b477f7ecbc58b826d4a134fef424b48fdf89f206` |
+| 1.04 | [figure-01-04-greenstone-axe.jpg](figure-01-04-greenstone-axe.jpg) | Martin Foreman；The Portable Antiquities Scheme / The Trustees of the British Museum | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [来源](https://commons.wikimedia.org/wiki/File:Group_6_Polished_Stone_Axe_from_Waddingham_%28FindID_415264%29.jpg)；与原书同一组三视图 | `5786094f0ce3a4d346aa8d3aa37892a40fae6e5a89ad3c958a2008eea6037ff9` |
+| 26.10 | [figure-26-10-beolit.jpg](figure-26-10-beolit.jpg) | Theredmonkey | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [来源](https://commons.wikimedia.org/wiki/File:Beolit_39_radio_1939.jpg)；原书灰阶图的彩色源照 | `1764a4a96eafbbaedb43e220dc0de244a78538719f645406532da71710f87dbf` |
+| 2.03 | [figure-02-03-cylinder-seal.jpg](figure-02-03-cylinder-seal.jpg) | 大都会艺术博物馆 1999.325.4 | [馆藏开放图，Public Domain](https://creativecommons.org/publicdomain/mark/1.0/) | [来源](https://www.metmuseum.org/art/collection/search/327600)；与原书一致的印章与现代印迹合照；原书为灰阶裁版 | `a42258e8570f925b9cff2e88a10f6cf54e36fba74a336169db570af4b3dd995e` |
