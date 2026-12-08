@@ -2,7 +2,7 @@
 
 按原书 37 章顺序整理。《手册》15 类为入库规范，《知识元分析》指导卡片写法，COPYS 辅助流程和检查。
 
-**全书逐小节第一轮。** 37 章、898 张单源知识卡草稿及 33 张既有主卡；稿件储存状态和证据核验状态分开。具体深度以进度表为准。
+**全书逐小节精读。** 37 章、898 张单源知识卡草稿及 33 张既有主卡；稿件储存状态和证据核验状态分开。第二轮核读按原章节路径覆盖，进度见下表；段证不与卡片数混计。
 
 **入口：** [草稿卡索引](04-knowledge/drafts/INDEX.md) · [章节目录](chapters/INDEX.md) · [全书逐小节精读进度](04-processing/reports/section-reading-index.md) · [知识卡](04-knowledge/README.md) · [九列证据与关系记录](04-knowledge/quality/evidence/) · [原书图号与页位](02-sources/figure-index.md)
 
