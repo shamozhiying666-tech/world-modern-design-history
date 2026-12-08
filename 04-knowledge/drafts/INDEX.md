@@ -1,8 +1,52 @@
-# 知识卡草稿：第 1–2 章
+# 知识卡草稿：全书
 
 这里只统计已具备来源页位和独立对象定义的待核草稿，不与主卡混算；“待核”不等于发现或证实了新史实。
 
 [已发布主卡索引](../README.md) · [全书进度](../../04-processing/reports/section-reading-index.md)
+
+## 5,000 知识元扩编进度
+
+5,000 目标启动后累计新增 **1443** 个有页位的知识元草稿（涉及 37 章）。该数字先按名称、十五类与已知别名排重，未将正式卡、关系或图号相加；跨译名同实体继续人工审核。基线已确认 4 条旧编号是别名，保留原锚点，不计作四个新对象。
+
+| 章节 | 扩编入表数 | 本章新增知识元 |
+|---|---:|---|
+| 01 | 24 | [打开本章新增知识元](chapters/01.md#source-grounded-units) |
+| 02 | 30 | [打开本章新增知识元](chapters/02.md#source-grounded-units) |
+| 03 | 27 | [打开本章新增知识元](chapters/03.md#source-grounded-units) |
+| 04 | 32 | [打开本章新增知识元](chapters/04.md#source-grounded-units) |
+| 05 | 32 | [打开本章新增知识元](chapters/05.md#source-grounded-units) |
+| 06 | 32 | [打开本章新增知识元](chapters/06.md#source-grounded-units) |
+| 07 | 38 | [打开本章新增知识元](chapters/07.md#source-grounded-units) |
+| 08 | 45 | [打开本章新增知识元](chapters/08.md#source-grounded-units) |
+| 09 | 22 | [打开本章新增知识元](chapters/09.md#source-grounded-units) |
+| 10 | 32 | [打开本章新增知识元](chapters/10.md#source-grounded-units) |
+| 11 | 33 | [打开本章新增知识元](chapters/11.md#source-grounded-units) |
+| 12 | 41 | [打开本章新增知识元](chapters/12.md#source-grounded-units) |
+| 13 | 47 | [打开本章新增知识元](chapters/13.md#source-grounded-units) |
+| 14 | 30 | [打开本章新增知识元](chapters/14.md#source-grounded-units) |
+| 15 | 32 | [打开本章新增知识元](chapters/15.md#source-grounded-units) |
+| 16 | 37 | [打开本章新增知识元](chapters/16.md#source-grounded-units) |
+| 17 | 46 | [打开本章新增知识元](chapters/17.md#source-grounded-units) |
+| 18 | 43 | [打开本章新增知识元](chapters/18.md#source-grounded-units) |
+| 19 | 20 | [打开本章新增知识元](chapters/19.md#source-grounded-units) |
+| 20 | 42 | [打开本章新增知识元](chapters/20.md#source-grounded-units) |
+| 21 | 47 | [打开本章新增知识元](chapters/21.md#source-grounded-units) |
+| 22 | 48 | [打开本章新增知识元](chapters/22.md#source-grounded-units) |
+| 23 | 57 | [打开本章新增知识元](chapters/23.md#source-grounded-units) |
+| 24 | 45 | [打开本章新增知识元](chapters/24.md#source-grounded-units) |
+| 25 | 38 | [打开本章新增知识元](chapters/25.md#source-grounded-units) |
+| 26 | 53 | [打开本章新增知识元](chapters/26.md#source-grounded-units) |
+| 27 | 39 | [打开本章新增知识元](chapters/27.md#source-grounded-units) |
+| 28 | 51 | [打开本章新增知识元](chapters/28.md#source-grounded-units) |
+| 29 | 46 | [打开本章新增知识元](chapters/29.md#source-grounded-units) |
+| 30 | 35 | [打开本章新增知识元](chapters/30.md#source-grounded-units) |
+| 31 | 44 | [打开本章新增知识元](chapters/31.md#source-grounded-units) |
+| 32 | 51 | [打开本章新增知识元](chapters/32.md#source-grounded-units) |
+| 33 | 35 | [打开本章新增知识元](chapters/33.md#source-grounded-units) |
+| 34 | 35 | [打开本章新增知识元](chapters/34.md#source-grounded-units) |
+| 35 | 44 | [打开本章新增知识元](chapters/35.md#source-grounded-units) |
+| 36 | 39 | [打开本章新增知识元](chapters/36.md#source-grounded-units) |
+| 37 | 51 | [打开本章新增知识元](chapters/37.md#source-grounded-units) |
 
 ## 第 1 章｜40 张单源对象草稿
 
