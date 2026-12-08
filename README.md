@@ -1,10 +1,13 @@
 # 世界现代设计史
 
-同一仓库，按原书章序整理。手册 15 类为主；《知识元分析》作写法参照，COPYS 只补充工作流程和机械检查。
+按原书 37 章顺序整理。《手册》15 类为入库规范，《知识元分析》指导卡片写法，COPYS 辅助流程和检查。
 
-- [37 章阅读目录](chapters/INDEX.md)
-- [按章查主卡](04-knowledge/README.md) · [九列证据账](04-knowledge/quality/evidence/README.md)
-- [全书图号和原页位索引](02-sources/figure-index.md)
-- [统一系统、类型与来源登记](system/INDEX.md)
+**入口：** [章节目录](chapters/INDEX.md) · [全书逐小节精读进度](04-processing/reports/section-reading-index.md) · [知识卡](04-knowledge/README.md) · [九列证据与关系记录](04-knowledge/quality/evidence/) · [原书图号与页位](02-sources/figure-index.md)
 
-阅读稿已覆盖 37 章；正式蒸馏从第 1 章开始，逐章记录实际进度。图位索引区分视觉已核、由图注定位、仅正文提及和编号缺口。原图按各自许可处理；本库不公开书籍扫描 PDF，也不把候选关系冒称已验收。
+- **章节导读**用来阅读正文脉络，**逐小节精读**依次列出知识元、关系证据和对应示例图。
+- **知识卡**按对象集中管理；同一对象不因跨章重复建卡。页位区分分章 PDF 页和印刷页，候选关系不当成正式图谱边。
+- **图版**保留原书编号与段落位置。可公开的同图直接嵌入，开放的同一藏品异照注明区别；仅有图源或未找到的图明确标注。不公开扫描 PDF。
+
+37 章都有导读，不等于 37 章已完成精读；精读以[逐章进度表](04-processing/reports/section-reading-index.md)为准。
+
+[统一入库规范和检查](system/README.md)
