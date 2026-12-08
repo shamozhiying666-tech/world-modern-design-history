@@ -1,6 +1,6 @@
 # 知识卡
 
-按章导航；每个对象只有一张主卡。目前第 1–2 章合计 29 张，不代表全部章节的卡片与关系已验收。
+按章导航；每个对象只有一张主卡。目前第 1–2 章合计 33 张，不代表全部章节的卡片与关系已验收。
 
 ## 第 1 章
 
@@ -42,3 +42,7 @@
 - [楔形文字（Cuneiform）](units/terms/cuneiform.md) · `term`
 - [苏美尔圆柱印章（图 2.03）（Sumerian cylinder seal (Figure 2.03)）](units/works/sumerian-cylinder-seal-1999-325-4.md) · `work`
 - [吕底亚金币（图 2.04）（Lydian gold coin (Figure 2.04)）](units/works/lydian-gold-coin-26-59-2.md) · `work`
+- [腓尼基文化（Phoenician culture）](units/cultures/phoenician-culture.md) · `culture`
+- [腓尼基字母（Phoenician alphabet）](units/terms/phoenician-alphabet.md) · `term`
+- [阿希雷姆石棺（图 2.06）（Sarcophagus of Ahiram (Figure 2.06)）](units/works/ahiram-sarcophagus-figure-2-06.md) · `work`
+- [雅典三排桨座船浅浮雕（图 2.05）（Athenian trireme relief (Figure 2.05)）](units/works/athenian-trireme-relief-figure-2-05.md) · `work`
