@@ -5,8 +5,8 @@
     "chapters": 37,
     "chapter_pdf_pages": 1573,
     "by_status": {
-      "visually_confirmed": 36,
-      "caption_indexed": 645,
+      "visually_confirmed": 41,
+      "caption_indexed": 640,
       "body_reference_only": 30,
       "sequence_gap_unconfirmed": 2
     },
@@ -529,7 +529,7 @@
         },
         {
           "figure_id": "3.05",
-          "status": "caption_indexed",
+          "status": "visually_confirmed",
           "caption_pdf_page": 8,
           "caption_print_page": 68,
           "body_reference_pdf_pages": [
@@ -540,13 +540,14 @@
               "pdf_page": 8,
               "signals": [
                 "caption_layout_strict",
-                "caption_raw_strict"
+                "caption_raw_strict",
+                "caption_visual:右栏下"
               ]
             }
           ],
           "public_image_included": false,
-          "visual_position": null,
-          "editorial_note": null,
+          "visual_position": "右栏下",
+          "editorial_note": "波特兰花瓶照片；图注与正文纪年分录，不推断人物身份。只定位，不转载原书图版。",
           "markdown_anchor": "fig-03-05"
         },
         {
@@ -4105,7 +4106,7 @@
         },
         {
           "figure_id": "12.26",
-          "status": "caption_indexed",
+          "status": "visually_confirmed",
           "caption_pdf_page": 37,
           "caption_print_page": 353,
           "body_reference_pdf_pages": [
@@ -4116,13 +4117,14 @@
               "pdf_page": 37,
               "signals": [
                 "caption_layout_strict",
-                "caption_raw_strict"
+                "caption_raw_strict",
+                "caption_visual:页首跨双栏"
               ]
             }
           ],
           "public_image_included": false,
-          "visual_position": null,
-          "editorial_note": null,
+          "visual_position": "页首跨双栏",
+          "editorial_note": "《圣春》诗歌内页跨页，不是封面；正文引图在前页右栏。只定位，不转载原书图版。",
           "markdown_anchor": "fig-12-26"
         },
         {
@@ -15266,7 +15268,7 @@
         },
         {
           "figure_id": "35.06",
-          "status": "caption_indexed",
+          "status": "visually_confirmed",
           "caption_pdf_page": 11,
           "caption_print_page": 859,
           "body_reference_pdf_pages": [
@@ -15277,38 +15279,42 @@
               "pdf_page": 11,
               "signals": [
                 "caption_layout_strict",
-                "caption_raw_strict"
+                "caption_raw_strict",
+                "caption_visual:左上"
               ]
             }
           ],
           "public_image_included": false,
-          "visual_position": null,
-          "editorial_note": null,
+          "visual_position": "左上",
+          "editorial_note": "郑曼陀绘保险公司月份牌；不是无锡茂伦丝缎厂案。只定位，不转载原书图版。",
           "markdown_anchor": "fig-35-06"
         },
         {
           "figure_id": "35.07",
-          "status": "caption_indexed",
+          "status": "visually_confirmed",
           "caption_pdf_page": 11,
           "caption_print_page": 859,
-          "body_reference_pdf_pages": [],
+          "body_reference_pdf_pages": [
+            11
+          ],
           "caption_candidates": [
             {
               "pdf_page": 11,
               "signals": [
                 "caption_layout_strict",
-                "caption_raw_strict"
+                "caption_raw_strict",
+                "caption_visual:右栏下"
               ]
             }
           ],
           "public_image_included": false,
-          "visual_position": null,
-          "editorial_note": null,
+          "visual_position": "右栏下",
+          "editorial_note": "郑曼陀绘上海汇明电筒电池制造厂月份牌；同页左栏正文引图。只定位，不转载原书图版。",
           "markdown_anchor": "fig-35-07"
         },
         {
           "figure_id": "35.08",
-          "status": "caption_indexed",
+          "status": "visually_confirmed",
           "caption_pdf_page": 12,
           "caption_print_page": 860,
           "body_reference_pdf_pages": [
@@ -15319,13 +15325,14 @@
               "pdf_page": 12,
               "signals": [
                 "caption_layout_strict",
-                "caption_raw_strict"
+                "caption_raw_strict",
+                "caption_visual:右上"
               ]
             }
           ],
           "public_image_included": false,
-          "visual_position": null,
-          "editorial_note": null,
+          "visual_position": "右上",
+          "editorial_note": "群英工作室为广生行所作月份牌，图注印 1937 年；不独归某一助手。只定位，不转载原书图版。",
           "markdown_anchor": "fig-35-08"
         },
         {
