@@ -5,9 +5,9 @@
     "chapters": 37,
     "chapter_pdf_pages": 1573,
     "by_status": {
-      "visually_confirmed": 33,
+      "visually_confirmed": 36,
       "caption_indexed": 645,
-      "body_reference_only": 33,
+      "body_reference_only": 30,
       "sequence_gap_unconfirmed": 2
     },
     "all_observed_or_gap_rows": 713,
@@ -4453,16 +4453,23 @@
         },
         {
           "figure_id": "13.08",
-          "status": "body_reference_only",
-          "caption_pdf_page": null,
-          "caption_print_page": null,
+          "status": "visually_confirmed",
+          "caption_pdf_page": 15,
+          "caption_print_page": 385,
           "body_reference_pdf_pages": [
             15
           ],
-          "caption_candidates": [],
+          "caption_candidates": [
+            {
+              "pdf_page": 15,
+              "signals": [
+                "caption_visual:右上单栏"
+              ]
+            }
+          ],
           "public_image_included": false,
-          "visual_position": null,
-          "editorial_note": null,
+          "visual_position": "右上单栏",
+          "editorial_note": "托马斯·戴制作的木质摇椅，约1855–1860年；实物照片。。只列原书页位，不公开图档。",
           "markdown_anchor": "fig-13-08"
         },
         {
@@ -4654,16 +4661,23 @@
         },
         {
           "figure_id": "13.18",
-          "status": "body_reference_only",
-          "caption_pdf_page": null,
-          "caption_print_page": null,
+          "status": "visually_confirmed",
+          "caption_pdf_page": 39,
+          "caption_print_page": 409,
           "body_reference_pdf_pages": [
             38
           ],
-          "caption_candidates": [],
+          "caption_candidates": [
+            {
+              "pdf_page": 39,
+              "signals": [
+                "caption_visual:页首跨双栏"
+              ]
+            }
+          ],
           "public_image_included": false,
-          "visual_position": null,
-          "editorial_note": null,
+          "visual_position": "页首跨双栏",
+          "editorial_note": "凡妮·帕尔莫描绘牛耕与农舍的美国农耕场景第1号，柯里尔与艾夫斯出版，1853年。。只列原书页位，不公开图档。",
           "markdown_anchor": "fig-13-18"
         },
         {
@@ -4704,16 +4718,23 @@
         },
         {
           "figure_id": "13.21",
-          "status": "body_reference_only",
-          "caption_pdf_page": null,
-          "caption_print_page": null,
+          "status": "visually_confirmed",
+          "caption_pdf_page": 42,
+          "caption_print_page": 412,
           "body_reference_pdf_pages": [
             42
           ],
-          "caption_candidates": [],
+          "caption_candidates": [
+            {
+              "pdf_page": 42,
+              "signals": [
+                "caption_visual:左栏中下部"
+              ]
+            }
+          ],
           "public_image_included": false,
-          "visual_position": null,
-          "editorial_note": null,
+          "visual_position": "左栏中下部",
+          "editorial_note": "1858年5月22日《弗兰克·莱斯利图报》版面，以插画报道纽约乳品业的卫生问题。。只列原书页位，不公开图档。",
           "markdown_anchor": "fig-13-21"
         },
         {
