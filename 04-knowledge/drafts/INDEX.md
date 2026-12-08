@@ -6,47 +6,306 @@
 
 ## 5,000 知识元扩编进度
 
-5,000 目标启动后累计新增 **1443** 个有页位的知识元草稿（涉及 37 章）。该数字先按名称、十五类与已知别名排重，未将正式卡、关系或图号相加；跨译名同实体继续人工审核。基线已确认 4 条旧编号是别名，保留原锚点，不计作四个新对象。
+5,000 目标启动后累计新增 **3189** 个有页位的知识元草稿（涉及 37 章）。该数字先按名称、十五类与已知别名排重，未将正式卡、关系或图号相加；跨译名同实体继续人工审核。基线已确认 4 条旧编号是别名，保留原锚点，不计作四个新对象。 另有 **251** 个旧条目通过单源复核（主卡 33，旧草稿 218），和扩编草稿分栏记录；未复核旧条目不纳入。
 
 | 章节 | 扩编入表数 | 本章新增知识元 |
 |---|---:|---|
 | 01 | 24 | [打开本章新增知识元](chapters/01.md#source-grounded-units) |
-| 02 | 30 | [打开本章新增知识元](chapters/02.md#source-grounded-units) |
-| 03 | 27 | [打开本章新增知识元](chapters/03.md#source-grounded-units) |
-| 04 | 32 | [打开本章新增知识元](chapters/04.md#source-grounded-units) |
-| 05 | 32 | [打开本章新增知识元](chapters/05.md#source-grounded-units) |
-| 06 | 32 | [打开本章新增知识元](chapters/06.md#source-grounded-units) |
-| 07 | 38 | [打开本章新增知识元](chapters/07.md#source-grounded-units) |
-| 08 | 45 | [打开本章新增知识元](chapters/08.md#source-grounded-units) |
-| 09 | 22 | [打开本章新增知识元](chapters/09.md#source-grounded-units) |
-| 10 | 32 | [打开本章新增知识元](chapters/10.md#source-grounded-units) |
-| 11 | 33 | [打开本章新增知识元](chapters/11.md#source-grounded-units) |
-| 12 | 41 | [打开本章新增知识元](chapters/12.md#source-grounded-units) |
-| 13 | 47 | [打开本章新增知识元](chapters/13.md#source-grounded-units) |
-| 14 | 30 | [打开本章新增知识元](chapters/14.md#source-grounded-units) |
-| 15 | 32 | [打开本章新增知识元](chapters/15.md#source-grounded-units) |
-| 16 | 37 | [打开本章新增知识元](chapters/16.md#source-grounded-units) |
-| 17 | 46 | [打开本章新增知识元](chapters/17.md#source-grounded-units) |
-| 18 | 43 | [打开本章新增知识元](chapters/18.md#source-grounded-units) |
-| 19 | 20 | [打开本章新增知识元](chapters/19.md#source-grounded-units) |
-| 20 | 42 | [打开本章新增知识元](chapters/20.md#source-grounded-units) |
-| 21 | 47 | [打开本章新增知识元](chapters/21.md#source-grounded-units) |
-| 22 | 48 | [打开本章新增知识元](chapters/22.md#source-grounded-units) |
-| 23 | 57 | [打开本章新增知识元](chapters/23.md#source-grounded-units) |
-| 24 | 45 | [打开本章新增知识元](chapters/24.md#source-grounded-units) |
-| 25 | 38 | [打开本章新增知识元](chapters/25.md#source-grounded-units) |
-| 26 | 53 | [打开本章新增知识元](chapters/26.md#source-grounded-units) |
-| 27 | 39 | [打开本章新增知识元](chapters/27.md#source-grounded-units) |
-| 28 | 51 | [打开本章新增知识元](chapters/28.md#source-grounded-units) |
-| 29 | 46 | [打开本章新增知识元](chapters/29.md#source-grounded-units) |
-| 30 | 35 | [打开本章新增知识元](chapters/30.md#source-grounded-units) |
-| 31 | 44 | [打开本章新增知识元](chapters/31.md#source-grounded-units) |
-| 32 | 51 | [打开本章新增知识元](chapters/32.md#source-grounded-units) |
-| 33 | 35 | [打开本章新增知识元](chapters/33.md#source-grounded-units) |
-| 34 | 35 | [打开本章新增知识元](chapters/34.md#source-grounded-units) |
-| 35 | 44 | [打开本章新增知识元](chapters/35.md#source-grounded-units) |
-| 36 | 39 | [打开本章新增知识元](chapters/36.md#source-grounded-units) |
-| 37 | 51 | [打开本章新增知识元](chapters/37.md#source-grounded-units) |
+| 02 | 25 | [打开本章新增知识元](chapters/02.md#source-grounded-units) |
+| 03 | 26 | [打开本章新增知识元](chapters/03.md#source-grounded-units) |
+| 04 | 42 | [打开本章新增知识元](chapters/04.md#source-grounded-units) |
+| 05 | 37 | [打开本章新增知识元](chapters/05.md#source-grounded-units) |
+| 06 | 112 | [打开本章新增知识元](chapters/06.md#source-grounded-units) |
+| 07 | 69 | [打开本章新增知识元](chapters/07.md#source-grounded-units) |
+| 08 | 99 | [打开本章新增知识元](chapters/08.md#source-grounded-units) |
+| 09 | 44 | [打开本章新增知识元](chapters/09.md#source-grounded-units) |
+| 10 | 74 | [打开本章新增知识元](chapters/10.md#source-grounded-units) |
+| 11 | 78 | [打开本章新增知识元](chapters/11.md#source-grounded-units) |
+| 12 | 120 | [打开本章新增知识元](chapters/12.md#source-grounded-units) |
+| 13 | 171 | [打开本章新增知识元](chapters/13.md#source-grounded-units) |
+| 14 | 116 | [打开本章新增知识元](chapters/14.md#source-grounded-units) |
+| 15 | 77 | [打开本章新增知识元](chapters/15.md#source-grounded-units) |
+| 16 | 48 | [打开本章新增知识元](chapters/16.md#source-grounded-units) |
+| 17 | 160 | [打开本章新增知识元](chapters/17.md#source-grounded-units) |
+| 18 | 76 | [打开本章新增知识元](chapters/18.md#source-grounded-units) |
+| 19 | 27 | [打开本章新增知识元](chapters/19.md#source-grounded-units) |
+| 20 | 81 | [打开本章新增知识元](chapters/20.md#source-grounded-units) |
+| 21 | 111 | [打开本章新增知识元](chapters/21.md#source-grounded-units) |
+| 22 | 95 | [打开本章新增知识元](chapters/22.md#source-grounded-units) |
+| 23 | 99 | [打开本章新增知识元](chapters/23.md#source-grounded-units) |
+| 24 | 120 | [打开本章新增知识元](chapters/24.md#source-grounded-units) |
+| 25 | 95 | [打开本章新增知识元](chapters/25.md#source-grounded-units) |
+| 26 | 89 | [打开本章新增知识元](chapters/26.md#source-grounded-units) |
+| 27 | 73 | [打开本章新增知识元](chapters/27.md#source-grounded-units) |
+| 28 | 131 | [打开本章新增知识元](chapters/28.md#source-grounded-units) |
+| 29 | 90 | [打开本章新增知识元](chapters/29.md#source-grounded-units) |
+| 30 | 82 | [打开本章新增知识元](chapters/30.md#source-grounded-units) |
+| 31 | 132 | [打开本章新增知识元](chapters/31.md#source-grounded-units) |
+| 32 | 150 | [打开本章新增知识元](chapters/32.md#source-grounded-units) |
+| 33 | 58 | [打开本章新增知识元](chapters/33.md#source-grounded-units) |
+| 34 | 56 | [打开本章新增知识元](chapters/34.md#source-grounded-units) |
+| 35 | 68 | [打开本章新增知识元](chapters/35.md#source-grounded-units) |
+| 36 | 114 | [打开本章新增知识元](chapters/36.md#source-grounded-units) |
+| 37 | 120 | [打开本章新增知识元](chapters/37.md#source-grounded-units) |
+
+<details>
+<summary>打开已按原书复核的旧知识元清单</summary>
+
+| 知识元 | 类别 | 复核页位（分章 PDF） |
+|---|---|---|
+| [史前](chapters/01.md#ch01-a01) | 术语 | 第 01 章 · PDF 2 |
+| [史前制物作为设计](chapters/01.md#ch01-a02) | 观念 | 第 01 章 · PDF 2 |
+| [能人（Homo habilis）](../units/terms/homo-habilis.md) | 术语 | 第 01 章 · PDF 2 |
+| [书写系统（Writing system）](chapters/01.md#ch01-a06) | 术语 | 第 01 章 · PDF 3 |
+| [克里斯托弗·斯特林格（Christopher Stringer）](chapters/01.md#ch01-a07) | 人物 | 第 01 章 · PDF 3 |
+| [多地区演化观点（Multiregional evolution hypothesis）](../units/concepts/multiregional-evolution.md) | 观念 | 第 01 章 · PDF 3 |
+| [米尔福德·沃尔波夫（Milford Wolpoff）](chapters/01.md#ch01-a08) | 人物 | 第 01 章 · PDF 3 |
+| [类文字（Proto-writing）](../units/terms/proto-writing.md) | 术语 | 第 01 章 · PDF 3 |
+| [走出非洲理论（Out of Africa theory）](../units/concepts/out-of-africa.md) | 观念 | 第 01 章 · PDF 3 |
+| [两面器（Biface）](chapters/01.md#ch01-a14) | 术语 | 第 01 章 · PDF 4 |
+| [史蒂芬·米森（Steven Mithen）](chapters/01.md#ch01-a16) | 人物 | 第 01 章 · PDF 4 |
+| [圣阿舍利（Saint-Acheul）](chapters/01.md#ch01-a12) | 地点 | 第 01 章 · PDF 4 |
+| [奥杜韦峡谷（Olduvai Gorge）](chapters/01.md#ch01-a10) | 地点 | 第 01 章 · PDF 4 |
+| [奥杜韦石器传统（Oldowan tool tradition）](../units/terms/oldowan-tool-tradition.md) | 术语 | 第 01 章 · PDF 4 |
+| [手斧展示假说](chapters/01.md#ch01-a17) | 观念 | 第 01 章 · PDF 4 |
+| [手斧（Handaxe）](chapters/01.md#ch01-a13) | 术语 | 第 01 章 · PDF 4 |
+| [路易斯·利基（Louis Leakey）](chapters/01.md#ch01-a09) | 人物 | 第 01 章 · PDF 4 |
+| [阿舍利石器传统（Acheulean）](../units/cultures/acheulean.md) | 文化 | 第 01 章 · PDF 4 |
+| [马雷克·科恩（Marek Kohn）](chapters/01.md#ch01-a15) | 人物 | 第 01 章 · PDF 4 |
+| [阿舍利手斧（图 1.02）（Acheulean handaxe shown in Figure 1.02）](../units/works/acheulean-handaxe-figure-1-02.md) | 作品 | 第 01 章 · PDF 5 |
+| [马尔卡昆图雷奥杜韦砍斫器（Melka Kunture Oldowan chopper）](../units/works/melka-kunture-oldowan-chopper.md) | 作品 | 第 01 章 · PDF 5 |
+| [马尔卡昆图雷（Melka Kunture）](chapters/01.md#ch01-a11) | 地点 | 第 01 章 · PDF 5 |
+| [候姆皋弓（Holmgaard bow；依书译名）](chapters/01.md#ch01-a23) | 作品 | 第 01 章 · PDF 6 |
+| [勒瓦卢瓦石核整备工序（Levallois prepared-core flaking）](../units/procedures/levallois-prepared-core-flaking.md) | 工序 | 第 01 章 · PDF 6 |
+| [复合工具（Composite tool）](chapters/01.md#ch01-a22) | 术语 | 第 01 章 · PDF 6 |
+| [奥瑞纳克（Aurignac）](chapters/01.md#ch01-a19) | 地点 | 第 01 章 · PDF 6 |
+| [奥瑞纳刮削器（图 1.03）](chapters/01.md#ch01-a20) | 作品 | 第 01 章 · PDF 6 |
+| [奥瑞纳文化（Aurignacian）](../units/cultures/aurignacian.md) | 文化 | 第 01 章 · PDF 6 |
+| [智人（Homo sapiens）](chapters/01.md#ch01-a03) | 术语 | 第 01 章 · PDF 6 |
+| [独木舟（Dugout canoe）](chapters/01.md#ch01-a24) | 术语 | 第 01 章 · PDF 6 |
+| [细石器（Microlith）](chapters/01.md#ch01-a21) | 术语 | 第 01 章 · PDF 6 |
+| [莫斯特石器传统（Mousterian）](chapters/01.md#ch01-a18) | 文化 | 第 01 章 · PDF 6 |
+| [三时代体系（Three-age system）](../units/terms/three-age-system.md) | 术语 | 第 01 章 · PDF 7 |
+| [中石器时代（Mesolithic）](../units/terms/mesolithic.md) | 术语 | 第 01 章 · PDF 7 |
+| [丹尼尔·威尔逊（Daniel Wilson）](../units/persons/daniel-wilson.md) | 人物 | 第 01 章 · PDF 7 |
+| [克里斯蒂安·于恩森·托姆森（Christian Jürgensen Thomsen）](../units/persons/christian-jurgensen-thomsen.md) | 人物 | 第 01 章 · PDF 7 |
+| [兰代尔派克绿岩斧（Langdale Pike greenstone axe）](../units/works/langdale-greenstone-axe.md) | 作品 | 第 01 章 · PDF 7 |
+| [兰代尔派克（Langdale Pike）](chapters/01.md#ch01-a31) | 地点 | 第 01 章 · PDF 7 |
+| [定居化（Sedentism）](chapters/01.md#ch01-a28) | 观念 | 第 01 章 · PDF 7 |
+| [扁斧（Adze）](chapters/01.md#ch01-a30) | 术语 | 第 01 章 · PDF 7 |
+| [新石器时代（Neolithic）](chapters/01.md#ch01-a27) | 术语 | 第 01 章 · PDF 7 |
+| [旧石器时代（Paleolithic）](chapters/01.md#ch01-a26) | 术语 | 第 01 章 · PDF 7 |
+| [石器时代（Stone Age）](chapters/01.md#ch01-a25) | 术语 | 第 01 章 · PDF 7 |
+| [磨制石器（Ground stone tools）](chapters/01.md#ch01-a29) | 术语 | 第 01 章 · PDF 7 |
+| [镰刀（Sickle）](chapters/01.md#ch01-a32) | 术语 | 第 01 章 · PDF 7 |
+| [岩刻（Rock engraving）](chapters/01.md#ch01-a35) | 术语 | 第 01 章 · PDF 8 |
+| [岩石艺术（Rock art）](../units/terms/rock-art.md) | 术语 | 第 01 章 · PDF 8 |
+| [欧莱里（Olary）](chapters/01.md#ch01-a37) | 地点 | 第 01 章 · PDF 8 |
+| [礼堂洞穴（Auditorium Cave）](chapters/01.md#ch01-a36) | 地点 | 第 01 章 · PDF 8 |
+| [绳文文化（Jōmon culture）](../units/cultures/jomon.md) | 文化 | 第 01 章 · PDF 8 |
+| [绳文早期陶制炊具（Early Jōmon cooking vessel）](../units/works/early-jomon-cooking-vessel-5000-bce.md) | 作品 | 第 01 章 · PDF 8 |
+| [绳纹装饰（Cord-mark decoration）](chapters/01.md#ch01-a34) | 术语 | 第 01 章 · PDF 8 |
+| [阿纳姆地（Arnhem Land）](chapters/01.md#ch01-a38) | 地点 | 第 01 章 · PDF 8 |
+| [陶器（Pottery）](chapters/01.md#ch01-a33) | 术语 | 第 01 章 · PDF 8 |
+| [阿杰尔高原（Tassili n’Ajjer）](chapters/01.md#ch01-a39) | 地点 | 第 01 章 · PDF 9 |
+| [奥贝德文化（Ubaid Culture）](../units/cultures/ubaid-culture.md) | 文化 | 第 02 章 · PDF 2 |
+| [文明（本章工作定义）（Civilization as urban social organization）](../units/terms/civilization-as-urban-social-organization.md) | 术语 | 第 02 章 · PDF 2 |
+| [泰勒阿布奥贝德陶碗（图 2.01）（Tell Abr Ubaid bowl (Figure 2.01)）](../units/works/tell-abr-ubaid-bowl-figure-2-01.md) | 作品 | 第 02 章 · PDF 2 |
+| [苏美尔文明（Sumerian Civilization）](../units/civilizations/sumerian-civilization.md) | 文明 | 第 02 章 · PDF 2 |
+| [乌鲁克文化（Uruk Culture）](../units/cultures/uruk-culture.md) | 文化 | 第 02 章 · PDF 3 |
+| [乌鲁克斜口碗（Bevelled-rim bowl）](chapters/02.md#ch02-uruk-bevelled-rim-bowl) | 术语 | 第 02 章 · PDF 3 |
+| [陶轮（Potter’s wheel）](../units/terms/potters-wheel.md) | 术语 | 第 02 章 · PDF 3 |
+| [圆柱印章（器类）（Cylinder seal）](chapters/02.md#ch02-cylinder-seal) | 术语 | 第 02 章 · PDF 4 |
+| [楔形文字（Cuneiform）](../units/terms/cuneiform.md) | 术语 | 第 02 章 · PDF 4 |
+| [苏美尔文—阿卡德文双语楔形铭文（Sumerian–Akkadian Bilingual Cuneiform Inscription）](../units/archives/sumerian-akkadian-cuneiform-inscription-86-11-286a.md) | 档案 | 第 02 章 · PDF 4 |
+| [黏土泥板（Clay tablet）](chapters/02.md#ch02-clay-tablet) | 术语 | 第 02 章 · PDF 4 |
+| [吕底亚王国（Kingdom of Lydia）](../units/political-entities/lydian-kingdom.md) | 政治主体 | 第 02 章 · PDF 5 |
+| [苏美尔圆柱印章（图 2.03）（Sumerian cylinder seal (Figure 2.03)）](../units/works/sumerian-cylinder-seal-1999-325-4.md) | 作品 | 第 02 章 · PDF 5 |
+| [吕底亚金币（图 2.04）（Lydian gold coin (Figure 2.04)）](../units/works/lydian-gold-coin-26-59-2.md) | 作品 | 第 02 章 · PDF 6 |
+| [腓尼基文化（Phoenician culture）](../units/cultures/phoenician-culture.md) | 文化 | 第 02 章 · PDF 6 |
+| [雅典三排桨座船浅浮雕（图 2.05）（Athenian trireme relief (Figure 2.05)）](../units/works/athenian-trireme-relief-figure-2-05.md) | 作品 | 第 02 章 · PDF 7 |
+| [古埃及文明（Ancient Egyptian civilization）](chapters/02.md#ch02-ancient-egyptian-civilization) | 文明 | 第 02 章 · PDF 8 |
+| [腓尼基字母（Phoenician alphabet）](../units/terms/phoenician-alphabet.md) | 术语 | 第 02 章 · PDF 8 |
+| [阿希雷姆石棺（图 2.06）（Sarcophagus of Ahiram (Figure 2.06)）](../units/works/ahiram-sarcophagus-figure-2-06.md) | 作品 | 第 02 章 · PDF 8 |
+| [古埃及象形文字（Egyptian hieroglyphs）](chapters/02.md#ch02-egyptian-hieroglyphs) | 术语 | 第 02 章 · PDF 9 |
+| [埃及世俗体（Egyptian Demotic script）](chapters/02.md#ch02-demotic-egyptian) | 术语 | 第 02 章 · PDF 9 |
+| [祭祀体（Hieratic script）](chapters/02.md#ch02-hieratic-script) | 术语 | 第 02 章 · PDF 9 |
+| [纸莎草纸（书写材料）（Papyrus writing material）](chapters/02.md#ch02-papyrus-writing-material) | 术语 | 第 02 章 · PDF 9 |
+| [丰收者容器（Harvester Vase）](chapters/02.md#ch02-harvester-vase) | 作品 | 第 02 章 · PDF 11 |
+| [卡马瑞斯陶器（Kamares ware）](chapters/02.md#ch02-kamares-ware) | 术语 | 第 02 章 · PDF 11 |
+| [图坦卡蒙墓折叠椅（图2.07）（Tutankhamun folding chair (Figure 2.07)）](chapters/02.md#ch02-tutankhamun-folding-chair-figure-2-07) | 作品 | 第 02 章 · PDF 11 |
+| [基克拉迪文化（Cycladic culture）](chapters/02.md#ch02-cycladic-culture) | 文化 | 第 02 章 · PDF 11 |
+| [米诺斯文明（Minoan civilization）](chapters/02.md#ch02-minoan-civilization) | 文明 | 第 02 章 · PDF 11 |
+| [迈锡尼文化（Mycenaean culture）](chapters/02.md#ch02-mycenaean-culture) | 文化 | 第 02 章 · PDF 11 |
+| [印度河流域文明（Indus Valley civilization）](chapters/02.md#ch02-indus-valley-civilization) | 文明 | 第 02 章 · PDF 12 |
+| [摩亨佐达罗印模（图2.08）（Mohenjo-daro seal (Figure 2.08)）](chapters/02.md#ch02-mohenjo-daro-seal-figure-2-08) | 作品 | 第 02 章 · PDF 12 |
+| [摩亨佐达罗（Mohenjo-daro）](chapters/02.md#ch02-mohenjo-daro) | 地点 | 第 02 章 · PDF 12 |
+| [线形文字 A（Linear A）](chapters/02.md#ch02-linear-a) | 术语 | 第 02 章 · PDF 12 |
+| [线形文字 B（Linear B）](chapters/02.md#ch02-linear-b) | 术语 | 第 02 章 · PDF 12 |
+| [印度河印模符号（Indus seal signs）](chapters/02.md#ch02-indus-signs) | 术语 | 第 02 章 · PDF 13 |
+| [摩亨佐达罗黏土牛车模型（图2.09）（Mohenjo-daro clay ox-cart model (Figure 2.09)）](chapters/02.md#ch02-mohenjo-daro-cart-model-figure-2-09) | 作品 | 第 02 章 · PDF 13 |
+| [仰韶文化（Yangshao culture）](chapters/02.md#ch02-yangshao-culture) | 文化 | 第 02 章 · PDF 14 |
+| [半坡遗址（Banpo site）](chapters/02.md#ch02-banpo-site) | 地点 | 第 02 章 · PDF 14 |
+| [大汶口文化（Dawenkou culture）](chapters/02.md#ch02-dawenkou-culture) | 文化 | 第 02 章 · PDF 14 |
+| [裴李岗文化（Peiligang culture）](chapters/02.md#ch02-peiligang-culture) | 文化 | 第 02 章 · PDF 14 |
+| [龙山文化（Longshan culture）](chapters/02.md#ch02-longshan-culture) | 文化 | 第 02 章 · PDF 14 |
+| [二里头文化（Erlitou culture）](chapters/02.md#ch02-erlitou-culture) | 文化 | 第 02 章 · PDF 15 |
+| [二里岗文化（Erligang culture）](chapters/02.md#ch02-erligang-culture) | 文化 | 第 02 章 · PDF 15 |
+| [商代青铜方鼎（图2.10）（Shang bronze fangding (Figure 2.10)）](chapters/02.md#ch02-shang-bronze-fangding-figure-2-10) | 作品 | 第 02 章 · PDF 15 |
+| [范铸法（Piece-mold casting）](chapters/02.md#ch02-piece-mold-casting) | 工序 | 第 02 章 · PDF 15 |
+| [鼎（器型）（Ding vessel type）](chapters/02.md#ch02-ding-vessel-type) | 术语 | 第 02 章 · PDF 15 |
+| [《考工记》（Kaogong ji）](chapters/02.md#ch02-kaogong-ji) | 出版物 | 第 02 章 · PDF 16 |
+| [甲骨文（Oracle-bone script）](chapters/02.md#ch02-oracle-bone-script) | 术语 | 第 02 章 · PDF 16 |
+| [金文（Chinese bronze inscriptions）](chapters/02.md#ch02-chinese-bronze-inscriptions) | 术语 | 第 02 章 · PDF 16 |
+| [商代甲骨（图2.11）（Shang oracle bone shown in Figure 2.11）](chapters/02.md#ch02-shang-oracle-bone-figure-2-11) | 作品 | 第 02 章 · PDF 17 |
+| [奥尔梅克文化（Olmec culture）](chapters/02.md#ch02-olmec-culture) | 文化 | 第 02 章 · PDF 17 |
+| [小篆（Small seal script）](chapters/02.md#ch02-small-seal-script) | 术语 | 第 02 章 · PDF 17 |
+| [楷书（Regular script）](chapters/02.md#ch02-regular-script) | 术语 | 第 02 章 · PDF 17 |
+| [竹简（Chinese bamboo slips）](chapters/02.md#ch02-chinese-bamboo-slips) | 术语 | 第 02 章 · PDF 17 |
+| [瓮棺文化（Urnfield culture）](chapters/02.md#ch02-urnfield-culture) | 文化 | 第 02 章 · PDF 18 |
+| [基里克斯](chapters/03.md#wdh-7df28c3a96a8) | 术语 | 第 03 章 · PDF 3 |
+| [克里斯莫斯椅](chapters/03.md#wdh-b4037204e1cd) | 术语 | 第 03 章 · PDF 4 |
+| [阿玛西斯赤陶杯](chapters/03.md#wdh-7842d6f07de1) | 作品 | 第 03 章 · PDF 4 |
+| [赫格索石碑](chapters/03.md#wdh-6e407b0c57a5) | 作品 | 第 03 章 · PDF 5 |
+| [希腊字母](chapters/03.md#wdh-53c025bf06a2) | 术语 | 第 03 章 · PDF 6 |
+| [汽转球](chapters/03.md#wdh-570b23f2198b) | 作品 | 第 03 章 · PDF 6 |
+| [吹制玻璃](chapters/03.md#wdh-8fc5207aa6aa) | 工序 | 第 03 章 · PDF 8 |
+| [罗马公共标识](chapters/03.md#wdh-acb68935c2cb) | 术语 | 第 03 章 · PDF 9 |
+| [罗马石刻铭文的布字与刻写](chapters/03.md#wdh-de31f1c76051) | 工序 | 第 03 章 · PDF 9 |
+| [维吉尔梵蒂冈抄本](chapters/03.md#wdh-16ffeda3aed7) | 作品 | 第 03 章 · PDF 10 |
+| [罗马石刻铭文](chapters/03.md#wdh-ab3201189d27) | 作品 | 第 03 章 · PDF 10 |
+| [古讷斯楚普大锅](chapters/03.md#wdh-2891a6b1fd7f) | 作品 | 第 03 章 · PDF 11 |
+| [哈尔斯塔特文化](chapters/03.md#wdh-1e4d8b9d5261) | 文化 | 第 03 章 · PDF 11 |
+| [拉坦诺文化](chapters/03.md#wdh-5566e5c88ebd) | 文化 | 第 03 章 · PDF 11 |
+| [拜占庭帝国](chapters/03.md#wdh-cbd9078f51e0) | 政治主体 | 第 03 章 · PDF 12 |
+| [行会工匠培养](chapters/04.md#wdh-883dd317ed80) | 工序 | 第 04 章 · PDF 4 |
+| [维拉尔](chapters/04.md#wdh-c0a5557a5e14) | 人物 | 第 04 章 · PDF 9 |
+| [卡洛林小写体](chapters/04.md#wdh-4f8d07068cb0) | 术语 | 第 04 章 · PDF 12 |
+| [伊本·穆格莱](chapters/04.md#wdh-00102d46d3ad) | 人物 | 第 04 章 · PDF 14 |
+| [库法体](chapters/04.md#wdh-719bd2dc6f6a) | 术语 | 第 04 章 · PDF 14 |
+| [比例书写规则](chapters/04.md#wdh-18dce2657521) | 工序 | 第 04 章 · PDF 14 |
+| [雅古特·穆斯泰阿绥米](chapters/04.md#wdh-ebdc615a27a7) | 人物 | 第 04 章 · PDF 14 |
+| [巴努·穆萨兄弟](chapters/04.md#wdh-8c2495def9ee) | 家族 | 第 04 章 · PDF 17 |
+| [系列部件生产](chapters/05.md#wdh-4d5556bf5bce) | 工序 | 第 05 章 · PDF 2 |
+| [秦始皇兵马俑](chapters/05.md#wdh-9925c26a5502) | 作品 | 第 05 章 · PDF 3 |
+| [旋转排版板](chapters/05.md#wdh-af661226b253) | 作品 | 第 05 章 · PDF 8 |
+| [平假名](chapters/05.md#wdh-93ff37962e6c) | 术语 | 第 05 章 · PDF 10 |
+| [片假名](chapters/05.md#wdh-01cae645a252) | 术语 | 第 05 章 · PDF 10 |
+| [婆罗米文](chapters/05.md#wdh-80c9c758c846) | 术语 | 第 05 章 · PDF 12 |
+| [阿育王石柱碑铭](chapters/05.md#wdh-a1d91b75abfc) | 档案 | 第 05 章 · PDF 12 |
+| [伊博乌科渥](chapters/05.md#wdh-ee089e0f75d7) | 地点 | 第 05 章 · PDF 13 |
+| [伊博乌科渥器物](chapters/05.md#wdh-5c8f3374e8a7) | 作品 | 第 05 章 · PDF 13 |
+| [萨巴特克瓮棺](chapters/05.md#wdh-586cb5450b22) | 作品 | 第 05 章 · PDF 15 |
+| [玛雅宫廷花瓶](chapters/05.md#wdh-2999960cd129) | 作品 | 第 05 章 · PDF 16 |
+| [莫希文化](chapters/05.md#wdh-01000e5d4a31) | 文化 | 第 05 章 · PDF 16 |
+| [莫希肖像容器](chapters/05.md#wdh-3064b5677897) | 作品 | 第 05 章 · PDF 16 |
+| [北极犬拉雪橇](chapters/05.md#wdh-bfc6b8944bd9) | 术语 | 第 05 章 · PDF 17 |
+| [安德烈亚·韦罗基奥](chapters/06.md#wdh-0994e88666a9) | 人物 | 第 06 章 · PDF 5 |
+| [韦罗基奥铜灯台](chapters/06.md#wdh-436076df38e2) | 作品 | 第 06 章 · PDF 6 |
+| [卡拉维尔轻帆船](chapters/06.md#wdh-c3fd327c4109) | 术语 | 第 06 章 · PDF 9 |
+| [哥白林工场](chapters/06.md#wdh-88b00f009f63) | 机构 | 第 06 章 · PDF 12 |
+| [勒布朗](chapters/06.md#wdh-164128e9d0ac) | 人物 | 第 06 章 · PDF 13 |
+| [《纽伦堡纪事》](chapters/06.md#wdh-8a50a1385240) | 出版物 | 第 06 章 · PDF 19 |
+| [杰弗里·托里](chapters/06.md#wdh-fcecac6e7712) | 人物 | 第 06 章 · PDF 25 |
+| [威廉·卡克斯顿](chapters/06.md#wdh-5d460afb38a8) | 人物 | 第 06 章 · PDF 28 |
+| [《国际象棋游戏》印本](chapters/06.md#wdh-028cefc5ef75) | 出版物 | 第 06 章 · PDF 29 |
+| [克里斯托夫·普拉丁](chapters/06.md#wdh-bcafd6f2fe0f) | 人物 | 第 06 章 · PDF 30 |
+| [丹尼尔·鲍姆贝格](chapters/06.md#wdh-b98a9b1c97ce) | 人物 | 第 06 章 · PDF 31 |
+| [伊兹尼克](chapters/06.md#wdh-7712a64e600a) | 地点 | 第 06 章 · PDF 34 |
+| [苏雷曼尼亚工匠聚集区](chapters/06.md#wdh-f607d12115da) | 地点 | 第 06 章 · PDF 35 |
+| [图格拉](chapters/06.md#wdh-de32d26c5a43) | 术语 | 第 06 章 · PDF 37 |
+| [易卜拉欣·穆特菲卡](chapters/06.md#wdh-7d934e4c95df) | 人物 | 第 06 章 · PDF 39 |
+| [《美洲大陆发现史》印本](chapters/06.md#wdh-70ca9374ee03) | 出版物 | 第 06 章 · PDF 40 |
+| [阿桑特交易砝码](chapters/07.md#wdh-8661f39a493b) | 作品 | 第 07 章 · PDF 3 |
+| [Huun 纸](chapters/07.md#wdh-9659a2ac60d7) | 术语 | 第 07 章 · PDF 6 |
+| [墨西哥早期印本（图7.06）](chapters/07.md#wdh-f42fd342d55c) | 出版物 | 第 07 章 · PDF 8 |
+| [威廉—玛丽风格雕花桌](chapters/07.md#wdh-f1666fa75bd5) | 作品 | 第 07 章 · PDF 14 |
+| [《独立宣言》印本（图7.12）](chapters/07.md#wdh-b1ebcffdd3f9) | 出版物 | 第 07 章 · PDF 16 |
+| [约翰·当列普](chapters/07.md#wdh-01cfe8873e8f) | 人物 | 第 07 章 · PDF 16 |
+| [泰姬陵](chapters/07.md#wdh-3114c1f66187) | 建筑 | 第 07 章 · PDF 18 |
+| [景德镇](chapters/07.md#wdh-23cd498a7d30) | 地点 | 第 07 章 · PDF 20 |
+| [明代座椅（图7.17）](chapters/07.md#wdh-582d5a38063a) | 作品 | 第 07 章 · PDF 21 |
+| [德川家族家纹](chapters/07.md#wdh-86463beb4a1b) | 作品 | 第 07 章 · PDF 24 |
+| [本阿弥光悦](chapters/07.md#wdh-c4baa929eec9) | 人物 | 第 07 章 · PDF 25 |
+| [珍妮纺纱机](chapters/08.md#wdh-b4b8f710daca) | 作品 | 第 08 章 · PDF 2 |
+| [伦敦机械学院](chapters/08.md#wdh-1e050dd439a5) | 机构 | 第 08 章 · PDF 5 |
+| [《舞蹈时刻》系列制品](chapters/08.md#wdh-ebf575752718) | 作品 | 第 08 章 · PDF 10 |
+| [木口木刻](chapters/08.md#wdh-70ff883ca911) | 工序 | 第 08 章 · PDF 13 |
+| [《英国鸟类史》鸟图](chapters/08.md#wdh-de3b71b6c68e) | 作品 | 第 08 章 · PDF 14 |
+| [威廉·普莱费尔](chapters/08.md#wdh-9e1edcde5c60) | 人物 | 第 08 章 · PDF 17 |
+| [统计图表（图8.13）](chapters/08.md#wdh-a1288d3d9328) | 作品 | 第 08 章 · PDF 18 |
+| [滚筒印刷](chapters/08.md#wdh-5e5299f288f6) | 工序 | 第 08 章 · PDF 19 |
+| [滚筒印刷机](chapters/08.md#wdh-d8ed44369296) | 作品 | 第 08 章 · PDF 19 |
+| [比德迈厄家具](chapters/08.md#wdh-5978c82e2ecd) | 术语 | 第 08 章 · PDF 25 |
+| [《新闻》（Vedomosti）](chapters/08.md#wdh-bed806287739) | 出版物 | 第 08 章 · PDF 28 |
+| [国立莫斯科印刷厂](chapters/08.md#wdh-d200a3be7868) | 机构 | 第 08 章 · PDF 28 |
+| [黄铜俄式水壶（图8.19）](chapters/08.md#wdh-80d7597327e7) | 作品 | 第 08 章 · PDF 28 |
+| [木制活字](chapters/08.md#wdh-bd561f4c0a73) | 术语 | 第 08 章 · PDF 33 |
+| [1851年万国工业博览会](chapters/09.md#wdh-3c95c13c3725) | 事件 | 第 09 章 · PDF 2 |
+| [日用茶具](chapters/09.md#wdh-dae525a9d0b5) | 作品 | 第 09 章 · PDF 4 |
+| [水晶宫](chapters/09.md#wdh-445bf65793b5) | 建筑 | 第 09 章 · PDF 7 |
+| [南肯辛顿博物机构](chapters/09.md#wdh-289d6e6c15be) | 机构 | 第 09 章 · PDF 8 |
+| [图像新闻](chapters/09.md#wdh-792147a5f45a) | 术语 | 第 09 章 · PDF 15 |
+| [《工作室》](chapters/10.md#wdh-e18c2c17174a) | 出版物 | 第 10 章 · PDF 30 |
+| [布达佩斯](chapters/11.md#wdh-028e9f0d39c3) | 地点 | 第 11 章 · PDF 18 |
+| [安萨尔多](chapters/11.md#wdh-7b78c767909d) | 机构 | 第 11 章 · PDF 20 |
+| [希腊字体（图11.16）](chapters/11.md#wdh-2a3aa230b914) | 作品 | 第 11 章 · PDF 30 |
+| [青年风格](chapters/12.md#wdh-34ed3f9c0be5) | 术语 | 第 12 章 · PDF 24 |
+| [瑞莫施密特椅子（1899）](chapters/12.md#wdh-4d71ebebcda7) | 作品 | 第 12 章 · PDF 29 |
+| [分离派展览馆](chapters/12.md#wdh-d903252e054e) | 建筑 | 第 12 章 · PDF 32 |
+| [咖啡与茶具（图12.27）](chapters/12.md#wdh-c025a142b0e5) | 作品 | 第 12 章 · PDF 39 |
+| [芬兰馆（巴黎博览会）](chapters/12.md#wdh-9d19452e32a2) | 建筑 | 第 12 章 · PDF 43 |
+| [费城百年博览会](chapters/13.md#wdh-39228346737b) | 事件 | 第 13 章 · PDF 6 |
+| [大急流城](chapters/13.md#wdh-279cfb294bbb) | 地点 | 第 13 章 · PDF 14 |
+| [邮购零售](chapters/13.md#wdh-2e0e3f7c99ad) | 工序 | 第 13 章 · PDF 36 |
+| [木刻新闻插图](chapters/13.md#wdh-e30abdb1af89) | 术语 | 第 13 章 · PDF 43 |
+| [蒸发式保冷](chapters/14.md#wdh-7cdfe5644a27) | 工序 | 第 14 章 · PDF 14 |
+| [1866年墨尔本跨殖民地展会](chapters/14.md#wdh-5f359bd01f80) | 事件 | 第 14 章 · PDF 18 |
+| [格雷齐尔肉类出口公司](chapters/14.md#wdh-b69dfeadcc21) | 机构 | 第 14 章 · PDF 24 |
+| [《墨西哥专辑》](chapters/15.md#wdh-94a3a0aac8ab) | 出版物 | 第 15 章 · PDF 4 |
+| [1906年工业艺术展](chapters/15.md#wdh-9879d7be3eea) | 事件 | 第 15 章 · PDF 20 |
+| [《描述埃及》第5卷](chapters/15.md#wdh-dd35109b5588) | 出版物 | 第 15 章 · PDF 24 |
+| [印度会场图](chapters/16.md#wdh-a8bd5b592404) | 作品 | 第 16 章 · PDF 3 |
+| [梅奥艺术学校](chapters/16.md#wdh-6a0450b243d2) | 机构 | 第 16 章 · PDF 6 |
+| [吉卜林](chapters/16.md#wdh-657505bccf09) | 人物 | 第 16 章 · PDF 7 |
+| [伯德伍德](chapters/16.md#wdh-9755eb229830) | 人物 | 第 16 章 · PDF 8 |
+| [米斯特里](chapters/16.md#wdh-7498dc2a2404) | 人物 | 第 16 章 · PDF 12 |
+| [梅林食品海报](chapters/16.md#wdh-b7ac7474fa25) | 作品 | 第 16 章 · PDF 14 |
+| [1902 河内博览会](chapters/16.md#wdh-ae7b3e502384) | 事件 | 第 16 章 · PDF 18 |
+| [三宝垄博览会](chapters/16.md#wdh-477f81bd758f) | 事件 | 第 16 章 · PDF 19 |
+| [布莱德利](chapters/16.md#wdh-5e5fe185b1a2) | 人物 | 第 16 章 · PDF 20 |
+| [詹姆士·娄](chapters/16.md#wdh-1ea9dbafa575) | 人物 | 第 16 章 · PDF 20 |
+| [T 型车](chapters/17.md#wdh-6a408d2622b0) | 作品 | 第 17 章 · PDF 8 |
+| [早期动力飞机](chapters/17.md#wdh-e0f1950edc31) | 作品 | 第 17 章 · PDF 10 |
+| [制造联盟](chapters/17.md#wdh-37818d5e866e) | 机构 | 第 17 章 · PDF 13 |
+| [AEG](chapters/17.md#wdh-31ef360eef16) | 机构 | 第 17 章 · PDF 14 |
+| [地铁字体](chapters/17.md#wdh-e92a229aa556) | 作品 | 第 17 章 · PDF 35 |
+| [奥利维蒂](chapters/17.md#wdh-c4dfd3a468ea) | 机构 | 第 17 章 · PDF 37 |
+| [自助零售](chapters/17.md#wdh-d16753eca910) | 工序 | 第 17 章 · PDF 45 |
+| [纽约大都会艺术博物馆](chapters/17.md#wdh-27a8b8b92873) | 机构 | 第 17 章 · PDF 48 |
+| [《雨》](chapters/18.md#wdh-9ff1cf96a862) | 作品 | 第 18 章 · PDF 10 |
+| [《费加罗报》](chapters/18.md#wdh-d8eb88e5beec) | 出版物 | 第 18 章 · PDF 13 |
+| [未来主义宣言](chapters/18.md#wdh-b6eb2de34806) | 出版物 | 第 18 章 · PDF 13 |
+| [《爆炸》](chapters/18.md#wdh-e8c653834715) | 出版物 | 第 18 章 · PDF 21 |
+| [《达达》](chapters/18.md#wdh-b37350194de2) | 出版物 | 第 18 章 · PDF 23 |
+| [美国招募海报](chapters/19.md#wdh-74672b79d799) | 作品 | 第 19 章 · PDF 9 |
+| [基金海报](chapters/19.md#wdh-37a9c2b11d0a) | 作品 | 第 19 章 · PDF 10 |
+| [《构成主义》](chapters/20.md#wdh-1c29c5406298) | 出版物 | 第 20 章 · PDF 11 |
+| [第三国际纪念塔](chapters/20.md#wdh-ead30a30186b) | 作品 | 第 20 章 · PDF 12 |
+| [拉玛诺娃](chapters/20.md#wdh-e650c34bf7d0) | 人物 | 第 20 章 · PDF 16 |
+| [至上主义茶壶](chapters/20.md#wdh-1a43122fcba9) | 作品 | 第 20 章 · PDF 17 |
+| [莫塞普罗姆](chapters/20.md#wdh-993148b6758e) | 机构 | 第 20 章 · PDF 22 |
+| [《关于它》](chapters/20.md#wdh-c51fc117493e) | 出版物 | 第 20 章 · PDF 26 |
+| [AIZ](chapters/21.md#wdh-7d405cb28f5a) | 出版物 | 第 21 章 · PDF 38 |
+| [漆艺花瓶](chapters/22.md#wdh-eee3e6c220b7) | 作品 | 第 22 章 · PDF 5 |
+| [殖民地展海报](chapters/22.md#wdh-62ca75f87cbb) | 作品 | 第 22 章 · PDF 20 |
+| [德贝尔尼和佩尼奥](chapters/22.md#wdh-e01b6363bd23) | 机构 | 第 22 章 · PDF 28 |
+| [营销管理局](chapters/23.md#wdh-8bb1b0dd8c07) | 机构 | 第 23 章 · PDF 2 |
+| [伊索康](chapters/23.md#wdh-976cf77e7de2) | 机构 | 第 23 章 · PDF 11 |
+| [斜躺长椅](chapters/23.md#wdh-f1fd98949511) | 作品 | 第 23 章 · PDF 12 |
+| [玻璃茶具](chapters/25.md#wdh-979a0de6a3d9) | 作品 | 第 25 章 · PDF 9 |
+
+</details>
 
 ## 第 1 章｜40 张单源对象草稿
 
