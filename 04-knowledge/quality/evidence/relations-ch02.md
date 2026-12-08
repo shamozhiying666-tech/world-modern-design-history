@@ -19,7 +19,7 @@
 | R02-13 | 苏美尔印章 → 吕底亚金币 | [045](../../../02-sources/world-design-history-v1/ch02/source-map.md#p045) 左栏 | 原书主张形态与视觉权威的关联；本节未给独立因果验证，不录入直接发明关系。 |
 | R02-14 | 币面狮子 → 克利萨斯 | [045](../../../02-sources/world-design-history-v1/ch02/source-map.md#p045) 至 [046](../../../02-sources/world-design-history-v1/ch02/source-map.md#p046) | 假说；实物有图形，图形身份和组合含义不确定。 |
 | R02-15 | 早期轮车 → 美索不达米亚单一起源 | [045](../../../02-sources/world-design-history-v1/ch02/source-map.md#p045) 至 [046](../../../02-sources/world-design-history-v1/ch02/source-map.md#p046) | 不成立为本章结论；作者也列北高加索和中欧。 |
-| R02-16 | 腓尼基文化：章内港市 → 比布鲁斯、西顿、泰尔 | [046](../../../02-sources/world-design-history-v1/ch02/source-map.md#p046) 右栏开头 | 原书明列；不推成首都或同一王国的行政层级。 |
+| R02-16 | 腓尼基文化：章内港市 → 比布鲁斯、西顿、泰尔 | [046](../../../02-sources/world-design-history-v1/ch02/source-map.md#p046) 右栏中下部，腓尼基小节第 2 段 | 原书明列；不推成首都或同一王国的行政层级。 |
 | R02-17 | 腓尼基贸易：输出实例 → 木材和紫染织物 | [046](../../../02-sources/world-design-history-v1/ch02/source-map.md#p046) 右栏末 | 原书列举；贸易货品并非全在同一城生产。 |
 | R02-18 | 造船组织：协调对象 → 分工、部件与装配 | [047](../../../02-sources/world-design-history-v1/ch02/source-map.md#p047) 右栏开头 | 作者借此与个体制陶、制小件比较；这是设计史解释，不当成现代职业制度。 |
 | R02-19 | 图 2.05 浅浮雕：示例主题 → 雅典三排桨座船 | [047](../../../02-sources/world-design-history-v1/ch02/source-map.md#p047) 左栏图注 | 原书图注；不能把雅典图像记作腓尼基船实物。 |
