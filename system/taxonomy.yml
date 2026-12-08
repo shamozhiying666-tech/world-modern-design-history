@@ -1,0 +1,24 @@
+taxonomy_version: '1.0'
+authority: handbook
+supplemental_validation: COPYS
+profiles:
+  copys_core:
+    meaning: "手册类型与 COPYS 当前八类交集；进入原模块前仍须通过其字段、来源和语义门禁。"
+  handbook_extension:
+    meaning: "手册正式类型；缺少原 COPYS 对应类型，不降低其在手册中的正式地位，也不声明原 COPYS 校验通过。"
+classes:
+  - {id: person, label_zh: 人物, profile: copys_core}
+  - {id: family, label_zh: 家族, profile: handbook_extension}
+  - {id: institution, label_zh: 机构, profile: copys_core}
+  - {id: political_entity, label_zh: 政治主体, profile: handbook_extension}
+  - {id: civilization, label_zh: 文明, profile: handbook_extension}
+  - {id: culture, label_zh: 文化, profile: handbook_extension}
+  - {id: place, label_zh: 地点, profile: copys_core}
+  - {id: building, label_zh: 建筑, profile: handbook_extension}
+  - {id: work, label_zh: 作品, profile: copys_core}
+  - {id: publication, label_zh: 出版物, profile: copys_core}
+  - {id: archive, label_zh: 档案, profile: handbook_extension}
+  - {id: term, label_zh: 术语, profile: copys_core}
+  - {id: concept, label_zh: 观念, profile: handbook_extension}
+  - {id: event, label_zh: 事件, profile: copys_core}
+  - {id: procedure, label_zh: 工序, profile: copys_core}
