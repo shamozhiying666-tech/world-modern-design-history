@@ -6,47 +6,47 @@
 
 ## 5,000 知识元扩编进度
 
-5,000 目标启动后累计新增 **4176** 个有页位的知识元草稿（涉及 37 章）。该数字先按名称、十五类与已知别名排重，未将正式卡、关系或图号相加；跨译名同实体继续人工审核。基线已确认 4 条旧编号是别名，保留原锚点，不计作四个新对象。 另有 **292** 个旧条目通过单源复核（主卡 33，旧草稿 259），和扩编草稿分栏记录；未复核旧条目不纳入。
+按单源可回查、保守排重的口径，本次整理 **5,000 个知识元**。5,000 目标启动后累计新增 **4622** 个有页位的知识元草稿（涉及 37 章）。该数字先按名称、十五类与已知别名排重，未将正式卡、关系或图号相加；跨译名同实体继续人工审核。基线已确认 4 条旧编号是别名，保留原锚点，不计作四个新对象。 另有 **378** 个旧条目通过单源复核（主卡 33，旧草稿 345），和扩编草稿分栏记录；未复核旧条目不纳入。
 
 | 章节 | 扩编入表数 | 本章新增知识元 |
 |---|---:|---|
 | 01 | 24 | [打开本章新增知识元](chapters/01.md#source-grounded-units) |
-| 02 | 31 | [打开本章新增知识元](chapters/02.md#source-grounded-units) |
+| 02 | 36 | [打开本章新增知识元](chapters/02.md#source-grounded-units) |
 | 03 | 33 | [打开本章新增知识元](chapters/03.md#source-grounded-units) |
 | 04 | 53 | [打开本章新增知识元](chapters/04.md#source-grounded-units) |
 | 05 | 47 | [打开本章新增知识元](chapters/05.md#source-grounded-units) |
 | 06 | 140 | [打开本章新增知识元](chapters/06.md#source-grounded-units) |
 | 07 | 88 | [打开本章新增知识元](chapters/07.md#source-grounded-units) |
 | 08 | 130 | [打开本章新增知识元](chapters/08.md#source-grounded-units) |
-| 09 | 44 | [打开本章新增知识元](chapters/09.md#source-grounded-units) |
-| 10 | 74 | [打开本章新增知识元](chapters/10.md#source-grounded-units) |
-| 11 | 78 | [打开本章新增知识元](chapters/11.md#source-grounded-units) |
-| 12 | 180 | [打开本章新增知识元](chapters/12.md#source-grounded-units) |
-| 13 | 220 | [打开本章新增知识元](chapters/13.md#source-grounded-units) |
-| 14 | 156 | [打开本章新增知识元](chapters/14.md#source-grounded-units) |
+| 09 | 53 | [打开本章新增知识元](chapters/09.md#source-grounded-units) |
+| 10 | 106 | [打开本章新增知识元](chapters/10.md#source-grounded-units) |
+| 11 | 107 | [打开本章新增知识元](chapters/11.md#source-grounded-units) |
+| 12 | 178 | [打开本章新增知识元](chapters/12.md#source-grounded-units) |
+| 13 | 228 | [打开本章新增知识元](chapters/13.md#source-grounded-units) |
+| 14 | 164 | [打开本章新增知识元](chapters/14.md#source-grounded-units) |
 | 15 | 110 | [打开本章新增知识元](chapters/15.md#source-grounded-units) |
 | 16 | 48 | [打开本章新增知识元](chapters/16.md#source-grounded-units) |
-| 17 | 196 | [打开本章新增知识元](chapters/17.md#source-grounded-units) |
+| 17 | 227 | [打开本章新增知识元](chapters/17.md#source-grounded-units) |
 | 18 | 76 | [打开本章新增知识元](chapters/18.md#source-grounded-units) |
 | 19 | 27 | [打开本章新增知识元](chapters/19.md#source-grounded-units) |
 | 20 | 123 | [打开本章新增知识元](chapters/20.md#source-grounded-units) |
-| 21 | 150 | [打开本章新增知识元](chapters/21.md#source-grounded-units) |
-| 22 | 136 | [打开本章新增知识元](chapters/22.md#source-grounded-units) |
-| 23 | 139 | [打开本章新增知识元](chapters/23.md#source-grounded-units) |
-| 24 | 155 | [打开本章新增知识元](chapters/24.md#source-grounded-units) |
-| 25 | 134 | [打开本章新增知识元](chapters/25.md#source-grounded-units) |
+| 21 | 178 | [打开本章新增知识元](chapters/21.md#source-grounded-units) |
+| 22 | 166 | [打开本章新增知识元](chapters/22.md#source-grounded-units) |
+| 23 | 168 | [打开本章新增知识元](chapters/23.md#source-grounded-units) |
+| 24 | 177 | [打开本章新增知识元](chapters/24.md#source-grounded-units) |
+| 25 | 166 | [打开本章新增知识元](chapters/25.md#source-grounded-units) |
 | 26 | 99 | [打开本章新增知识元](chapters/26.md#source-grounded-units) |
-| 27 | 132 | [打开本章新增知识元](chapters/27.md#source-grounded-units) |
-| 28 | 202 | [打开本章新增知识元](chapters/28.md#source-grounded-units) |
-| 29 | 130 | [打开本章新增知识元](chapters/29.md#source-grounded-units) |
-| 30 | 101 | [打开本章新增知识元](chapters/30.md#source-grounded-units) |
+| 27 | 153 | [打开本章新增知识元](chapters/27.md#source-grounded-units) |
+| 28 | 256 | [打开本章新增知识元](chapters/28.md#source-grounded-units) |
+| 29 | 165 | [打开本章新增知识元](chapters/29.md#source-grounded-units) |
+| 30 | 100 | [打开本章新增知识元](chapters/30.md#source-grounded-units) |
 | 31 | 188 | [打开本章新增知识元](chapters/31.md#source-grounded-units) |
-| 32 | 222 | [打开本章新增知识元](chapters/32.md#source-grounded-units) |
-| 33 | 78 | [打开本章新增知识元](chapters/33.md#source-grounded-units) |
-| 34 | 75 | [打开本章新增知识元](chapters/34.md#source-grounded-units) |
-| 35 | 93 | [打开本章新增知识元](chapters/35.md#source-grounded-units) |
-| 36 | 144 | [打开本章新增知识元](chapters/36.md#source-grounded-units) |
-| 37 | 120 | [打开本章新增知识元](chapters/37.md#source-grounded-units) |
+| 32 | 221 | [打开本章新增知识元](chapters/32.md#source-grounded-units) |
+| 33 | 118 | [打开本章新增知识元](chapters/33.md#source-grounded-units) |
+| 34 | 96 | [打开本章新增知识元](chapters/34.md#source-grounded-units) |
+| 35 | 113 | [打开本章新增知识元](chapters/35.md#source-grounded-units) |
+| 36 | 143 | [打开本章新增知识元](chapters/36.md#source-grounded-units) |
+| 37 | 117 | [打开本章新增知识元](chapters/37.md#source-grounded-units) |
 
 <details>
 <summary>打开已按原书复核的旧知识元清单</summary>
@@ -239,6 +239,7 @@
 | [比德迈厄家具](chapters/08.md#wdh-5978c82e2ecd) | 术语 | 第 08 章 · PDF 25 |
 | [《新闻》（Vedomosti）](chapters/08.md#wdh-bed806287739) | 出版物 | 第 08 章 · PDF 28 |
 | [国立莫斯科印刷厂](chapters/08.md#wdh-d200a3be7868) | 机构 | 第 08 章 · PDF 28 |
+| [图拉泛京工厂](chapters/08.md#wdh-6353b20d07fb) | 机构 | 第 08 章 · PDF 28 |
 | [黄铜俄式水壶（图8.19）](chapters/08.md#wdh-80d7597327e7) | 作品 | 第 08 章 · PDF 28 |
 | [木制活字](chapters/08.md#wdh-bd561f4c0a73) | 术语 | 第 08 章 · PDF 33 |
 | [1851年万国工业博览会](chapters/09.md#wdh-3c95c13c3725) | 事件 | 第 09 章 · PDF 2 |
@@ -246,15 +247,27 @@
 | [水晶宫](chapters/09.md#wdh-445bf65793b5) | 建筑 | 第 09 章 · PDF 7 |
 | [南肯辛顿博物机构](chapters/09.md#wdh-289d6e6c15be) | 机构 | 第 09 章 · PDF 8 |
 | [图像新闻](chapters/09.md#wdh-792147a5f45a) | 术语 | 第 09 章 · PDF 15 |
+| [奥布里·比亚兹莱](chapters/10.md#wdh-e465508deca8) | 人物 | 第 10 章 · PDF 16 |
+| [《杰弗雷·乔叟作品集》该版](chapters/10.md#wdh-07f1fd78f36c) | 出版物 | 第 10 章 · PDF 26 |
 | [《工作室》](chapters/10.md#wdh-e18c2c17174a) | 出版物 | 第 10 章 · PDF 30 |
+| [《红磨坊》海报](chapters/11.md#wdh-3173520bfd8d) | 作品 | 第 11 章 · PDF 9 |
+| [图卢兹-劳特累克](chapters/11.md#wdh-72f6226c28ec) | 人物 | 第 11 章 · PDF 9 |
+| [有轨电车（该书例）](chapters/11.md#wdh-739b05f1f317) | 作品 | 第 11 章 · PDF 12 |
 | [布达佩斯](chapters/11.md#wdh-028e9f0d39c3) | 地点 | 第 11 章 · PDF 18 |
 | [安萨尔多](chapters/11.md#wdh-7b78c767909d) | 机构 | 第 11 章 · PDF 20 |
+| [阿姆布罗伊斯·费曼·迪多特](chapters/11.md#wdh-1bf2ec016a48) | 人物 | 第 11 章 · PDF 29 |
 | [希腊字体（图11.16）](chapters/11.md#wdh-2a3aa230b914) | 作品 | 第 11 章 · PDF 30 |
+| [《茶花女》海报](chapters/12.md#wdh-236d76ea4ebe) | 作品 | 第 12 章 · PDF 17 |
+| [查尔斯·雷尼·麦金托什](chapters/12.md#wdh-cc77c368bfc9) | 人物 | 第 12 章 · PDF 22 |
+| [奥托·艾克曼](chapters/12.md#wdh-2604d93e944f) | 人物 | 第 12 章 · PDF 24 |
 | [青年风格](chapters/12.md#wdh-34ed3f9c0be5) | 术语 | 第 12 章 · PDF 24 |
 | [瑞莫施密特椅子（1899）](chapters/12.md#wdh-4d71ebebcda7) | 作品 | 第 12 章 · PDF 29 |
 | [分离派展览馆](chapters/12.md#wdh-d903252e054e) | 建筑 | 第 12 章 · PDF 32 |
 | [咖啡与茶具（图12.27）](chapters/12.md#wdh-c025a142b0e5) | 作品 | 第 12 章 · PDF 39 |
+| [茱莉亚·乔纳伊](chapters/12.md#wdh-f6f63d0d5339) | 人物 | 第 12 章 · PDF 39 |
+| [爱德华·奥肯](chapters/12.md#wdh-4e98fc21b748) | 人物 | 第 12 章 · PDF 40 |
 | [芬兰馆（巴黎博览会）](chapters/12.md#wdh-9d19452e32a2) | 建筑 | 第 12 章 · PDF 43 |
+| [震颤派座椅](chapters/13.md#wdh-1fa746a1802d) | 作品 | 第 13 章 · PDF 4 |
 | [费城百年博览会](chapters/13.md#wdh-39228346737b) | 事件 | 第 13 章 · PDF 6 |
 | [大急流城](chapters/13.md#wdh-279cfb294bbb) | 地点 | 第 13 章 · PDF 14 |
 | [邮购零售](chapters/13.md#wdh-2e0e3f7c99ad) | 工序 | 第 13 章 · PDF 36 |
@@ -279,70 +292,143 @@
 | [早期动力飞机](chapters/17.md#wdh-e0f1950edc31) | 作品 | 第 17 章 · PDF 10 |
 | [制造联盟](chapters/17.md#wdh-37818d5e866e) | 机构 | 第 17 章 · PDF 13 |
 | [AEG](chapters/17.md#wdh-31ef360eef16) | 机构 | 第 17 章 · PDF 14 |
+| [乔代恩](chapters/17.md#wdh-44e9c1d53ead) | 人物 | 第 17 章 · PDF 29 |
 | [地铁字体](chapters/17.md#wdh-e92a229aa556) | 作品 | 第 17 章 · PDF 35 |
+| [蒙台梭利](chapters/17.md#wdh-df541d543dc4) | 人物 | 第 17 章 · PDF 36 |
 | [奥利维蒂](chapters/17.md#wdh-c4dfd3a468ea) | 机构 | 第 17 章 · PDF 37 |
 | [自助零售](chapters/17.md#wdh-d16753eca910) | 工序 | 第 17 章 · PDF 45 |
 | [纽约大都会艺术博物馆](chapters/17.md#wdh-27a8b8b92873) | 机构 | 第 17 章 · PDF 48 |
 | [《雨》](chapters/18.md#wdh-9ff1cf96a862) | 作品 | 第 18 章 · PDF 10 |
+| [阿波利奈尔](chapters/18.md#wdh-95052304c6b1) | 人物 | 第 18 章 · PDF 10 |
 | [《费加罗报》](chapters/18.md#wdh-d8eb88e5beec) | 出版物 | 第 18 章 · PDF 13 |
 | [未来主义宣言](chapters/18.md#wdh-b6eb2de34806) | 出版物 | 第 18 章 · PDF 13 |
 | [《爆炸》](chapters/18.md#wdh-e8c653834715) | 出版物 | 第 18 章 · PDF 21 |
 | [《达达》](chapters/18.md#wdh-b37350194de2) | 出版物 | 第 18 章 · PDF 23 |
 | [美国招募海报](chapters/19.md#wdh-74672b79d799) | 作品 | 第 19 章 · PDF 9 |
 | [基金海报](chapters/19.md#wdh-37a9c2b11d0a) | 作品 | 第 19 章 · PDF 10 |
+| [霍尔韦恩](chapters/19.md#wdh-a0ede9c2e6ea) | 人物 | 第 19 章 · PDF 10 |
+| [罗斯塔](chapters/20.md#wdh-342a70d3d3ba) | 机构 | 第 20 章 · PDF 6 |
 | [《构成主义》](chapters/20.md#wdh-1c29c5406298) | 出版物 | 第 20 章 · PDF 11 |
+| [塔特林](chapters/20.md#wdh-67fabf40361f) | 人物 | 第 20 章 · PDF 11 |
 | [第三国际纪念塔](chapters/20.md#wdh-ead30a30186b) | 作品 | 第 20 章 · PDF 12 |
+| [罗德琴科](chapters/20.md#wdh-17e9ff647105) | 人物 | 第 20 章 · PDF 14 |
 | [拉玛诺娃](chapters/20.md#wdh-e650c34bf7d0) | 人物 | 第 20 章 · PDF 16 |
 | [至上主义茶壶](chapters/20.md#wdh-1a43122fcba9) | 作品 | 第 20 章 · PDF 17 |
 | [莫塞普罗姆](chapters/20.md#wdh-993148b6758e) | 机构 | 第 20 章 · PDF 22 |
 | [《关于它》](chapters/20.md#wdh-c51fc117493e) | 出版物 | 第 20 章 · PDF 26 |
+| [利西茨基](chapters/20.md#wdh-59dc872bbda5) | 人物 | 第 20 章 · PDF 26 |
+| [豪斯曼](chapters/21.md#wdh-f3653ce2156a) | 人物 | 第 21 章 · PDF 5 |
 | [施维特斯](chapters/21.md#wdh-43bf4b10ba73) | 人物 | 第 21 章 · PDF 8 |
+| [包豪斯](chapters/21.md#wdh-eb785bf02c42) | 机构 | 第 21 章 · PDF 10 |
+| [格罗皮乌斯](chapters/21.md#wdh-0eccf3de1a78) | 人物 | 第 21 章 · PDF 10 |
+| [布劳耶](chapters/21.md#wdh-b2502e5add90) | 人物 | 第 21 章 · PDF 19 |
 | [布兰特](chapters/21.md#wdh-283f9e60728c) | 人物 | 第 21 章 · PDF 20 |
 | [许特-利霍茨基](chapters/21.md#wdh-cdc0d1ff9313) | 人物 | 第 21 章 · PDF 25 |
 | [奇肖尔德](chapters/21.md#wdh-c45d5366ec8d) | 人物 | 第 21 章 · PDF 34 |
+| [《油》封面](chapters/21.md#wdh-c59f07506204) | 作品 | 第 21 章 · PDF 37 |
 | [AIZ](chapters/21.md#wdh-7d405cb28f5a) | 出版物 | 第 21 章 · PDF 38 |
 | [哈特菲尔德](chapters/21.md#wdh-9b8e803b68d9) | 人物 | 第 21 章 · PDF 38 |
+| [格鲁特](chapters/22.md#wdh-cb5c1994c2b4) | 人物 | 第 22 章 · PDF 5 |
 | [漆艺花瓶](chapters/22.md#wdh-eee3e6c220b7) | 作品 | 第 22 章 · PDF 5 |
+| [让·杜南](chapters/22.md#wdh-8e5eb7f8f576) | 人物 | 第 22 章 · PDF 5 |
+| [鲁尔曼](chapters/22.md#wdh-4dea1520aa23) | 人物 | 第 22 章 · PDF 6 |
+| [陶伯-阿尔普](chapters/22.md#wdh-4a97435e33da) | 人物 | 第 22 章 · PDF 8 |
+| [勒·柯布西耶](chapters/22.md#wdh-6042886b9f91) | 人物 | 第 22 章 · PDF 9 |
+| [雪铁龙](chapters/22.md#wdh-dfb30daf6036) | 机构 | 第 22 章 · PDF 18 |
+| [德默尔](chapters/22.md#wdh-7ebe2fd2ba26) | 人物 | 第 22 章 · PDF 20 |
 | [殖民地展海报](chapters/22.md#wdh-62ca75f87cbb) | 作品 | 第 22 章 · PDF 20 |
 | [卡桑德拉](chapters/22.md#wdh-a88829d3f416) | 人物 | 第 22 章 · PDF 26 |
 | [德贝尔尼和佩尼奥](chapters/22.md#wdh-e01b6363bd23) | 机构 | 第 22 章 · PDF 28 |
 | [本杰明·拉比耶](chapters/22.md#wdh-69dbac290610) | 人物 | 第 22 章 · PDF 28 |
 | [营销管理局](chapters/23.md#wdh-8bb1b0dd8c07) | 机构 | 第 23 章 · PDF 2 |
+| [戈登·拉塞尔](chapters/23.md#wdh-c1a1340d0ef9) | 人物 | 第 23 章 · PDF 4 |
+| [亨利·贝克](chapters/23.md#wdh-d9cf1b60752f) | 人物 | 第 23 章 · PDF 7 |
+| [弗兰克·皮克](chapters/23.md#wdh-d61b7acf7c8b) | 人物 | 第 23 章 · PDF 7 |
+| [BBC](chapters/23.md#wdh-8e1ffbc57855) | 机构 | 第 23 章 · PDF 9 |
 | [伊索康](chapters/23.md#wdh-976cf77e7de2) | 机构 | 第 23 章 · PDF 11 |
 | [斜躺长椅](chapters/23.md#wdh-f1fd98949511) | 作品 | 第 23 章 · PDF 12 |
+| [阿尔托](chapters/23.md#wdh-09ec634ee6d3) | 人物 | 第 23 章 · PDF 13 |
 | [《艺术与工业》](chapters/23.md#wdh-944117a03d72) | 出版物 | 第 23 章 · PDF 17 |
+| [李-艾略特](chapters/23.md#wdh-0d5146b1378c) | 人物 | 第 23 章 · PDF 25 |
 | [《曲折》Wendingen](chapters/24.md#wdh-42c5dab79a4a) | 出版物 | 第 24 章 · PDF 5 |
+| [里特维德](chapters/24.md#wdh-9513b98ebe17) | 人物 | 第 24 章 · PDF 8 |
+| [吉斯本公司](chapters/24.md#wdh-b44a0ed6ec5b) | 机构 | 第 24 章 · PDF 9 |
+| [《风格》De Stijl](chapters/24.md#wdh-2c4808d83b0a) | 出版物 | 第 24 章 · PDF 15 |
+| [凡·杜斯伯格](chapters/24.md#wdh-aa53d2d683a9) | 人物 | 第 24 章 · PDF 15 |
 | [赫伯特·马特](chapters/24.md#wdh-a0ef9eeb6056) | 人物 | 第 24 章 · PDF 40 |
+| [西奥·巴尔莫](chapters/24.md#wdh-627168cea138) | 人物 | 第 24 章 · PDF 47 |
+| [约瑟夫·戈恰尔](chapters/25.md#wdh-f5c5405d6a1a) | 人物 | 第 25 章 · PDF 5 |
+| [卡雷尔·泰格](chapters/25.md#wdh-e7536a5a65ad) | 人物 | 第 25 章 · PDF 7 |
+| [拉迪斯拉夫·苏特纳尔](chapters/25.md#wdh-f945f494388f) | 人物 | 第 25 章 · PDF 9 |
 | [玻璃茶具](chapters/25.md#wdh-979a0de6a3d9) | 作品 | 第 25 章 · PDF 9 |
+| [沃伊捷赫·派西古](chapters/25.md#wdh-6d45670b4197) | 人物 | 第 25 章 · PDF 14 |
 | [波兰应用艺术协会](chapters/25.md#wdh-1d33d217fc0c) | 机构 | 第 25 章 · PDF 24 |
 | [奥托·纽拉特](chapters/25.md#wdh-888fbbe6f57c) | 人物 | 第 25 章 · PDF 39 |
 | [约瑟夫·霍夫曼](chapters/25.md#wdh-70a48c462d2d) | 人物 | 第 25 章 · PDF 40 |
 | [约瑟夫·宾德尔](chapters/25.md#wdh-19b8c4b65037) | 人物 | 第 25 章 · PDF 44 |
+| [拉齐斯·克兹玛](chapters/25.md#wdh-8b31cdff7c8f) | 人物 | 第 25 章 · PDF 48 |
 | [拉约什·卡萨克](chapters/25.md#wdh-7dfaa6ec18a6) | 人物 | 第 25 章 · PDF 52 |
+| [爱德华·潘卡拉](chapters/25.md#wdh-904b595d2950) | 人物 | 第 25 章 · PDF 54 |
+| [《现代》杂志](chapters/25.md#wdh-cce5770d0b1d) | 出版物 | 第 25 章 · PDF 58 |
+| [马塞尔·詹科](chapters/25.md#wdh-7c4389ae656d) | 人物 | 第 25 章 · PDF 58 |
 | [瑞典手工艺与设计协会](chapters/26.md#wdh-fee8157d820d) | 机构 | 第 26 章 · PDF 3 |
+| [丹麦皇家美术学院](chapters/26.md#wdh-472a17de5b19) | 机构 | 第 26 章 · PDF 9 |
+| [卡雷·克林特](chapters/26.md#wdh-281801c29b29) | 人物 | 第 26 章 · PDF 9 |
 | [林格伦](chapters/26.md#wdh-721f69700e93) | 人物 | 第 26 章 · PDF 15 |
+| [雅各布·雅各布森](chapters/26.md#wdh-ba62acbae3d3) | 人物 | 第 26 章 · PDF 15 |
 | [艾诺·阿尔托](chapters/26.md#wdh-8a7ca11d523e) | 人物 | 第 26 章 · PDF 17 |
 | [托瓦德·宾斯保尔](chapters/26.md#wdh-b7d2bfa651d5) | 人物 | 第 26 章 · PDF 26 |
+| [德佩罗](chapters/27.md#wdh-b837651a3fe0) | 人物 | 第 27 章 · PDF 7 |
+| [吉奥·庞帝](chapters/27.md#wdh-aaaebb5d3df0) | 人物 | 第 27 章 · PDF 13 |
+| [丹特·吉奥科萨](chapters/27.md#wdh-5682b27f9f7a) | 人物 | 第 27 章 · PDF 27 |
+| [卡皮耶罗](chapters/27.md#wdh-bca02835ba46) | 人物 | 第 27 章 · PDF 31 |
 | [马戈工作室](chapters/27.md#wdh-1ad6da470ce5) | 机构 | 第 27 章 · PDF 31 |
 | [《Casabella》](chapters/27.md#wdh-35df3f3d7d31) | 出版物 | 第 27 章 · PDF 37 |
+| [安东尼奥·费罗](chapters/27.md#wdh-d25952ea66f9) | 人物 | 第 27 章 · PDF 59 |
+| [彼得·穆勒-芒克](chapters/28.md#wdh-beca2156ec8b) | 人物 | 第 28 章 · PDF 10 |
+| [拉塞尔·赖特](chapters/28.md#wdh-21de76719c1b) | 人物 | 第 28 章 · PDF 18 |
+| [R. 巴克敏斯特·富勒](chapters/28.md#wdh-df0d8d999c93) | 人物 | 第 28 章 · PDF 33 |
 | [马乔丽·斯图尔特·乔伊娜](chapters/28.md#wdh-29d0c56d11d5) | 人物 | 第 28 章 · PDF 35 |
+| [亨利·德雷夫斯](chapters/28.md#wdh-d61bd523dea4) | 人物 | 第 28 章 · PDF 49 |
+| [雷蒙德·罗维](chapters/28.md#wdh-7132124b21ef) | 人物 | 第 28 章 · PDF 53 |
+| [乔治·弗雷德·凯克](chapters/28.md#wdh-ac15b522e56b) | 人物 | 第 28 章 · PDF 60 |
 | [保罗·奥特布里奇](chapters/28.md#wdh-968a7e4280c8) | 人物 | 第 28 章 · PDF 67 |
+| [玛格丽特·伯克-怀特](chapters/28.md#wdh-026bddd7f890) | 人物 | 第 28 章 · PDF 72 |
+| [克拉拉·波塞特](chapters/29.md#wdh-160b8a00dd4a) | 人物 | 第 29 章 · PDF 8 |
+| [康纳德·马萨格尔](chapters/29.md#wdh-1766b260408d) | 人物 | 第 29 章 · PDF 13 |
+| [同名推广海报](chapters/29.md#wdh-a78b27a9a8c5) | 作品 | 第 29 章 · PDF 27 |
+| [墨西哥公共教育部 SEP](chapters/29.md#wdh-628d2e168dd6) | 机构 | 第 29 章 · PDF 31 |
 | [《前线对前线》](chapters/29.md#wdh-135331c30784) | 出版物 | 第 29 章 · PDF 36 |
+| [革命作家与艺术家联盟 LEAR](chapters/29.md#wdh-dcb0ac30c4e1) | 机构 | 第 29 章 · PDF 36 |
 | [卢西奥·科斯塔](chapters/29.md#wdh-a5baaeb206fe) | 人物 | 第 29 章 · PDF 44 |
+| [社会主义青年联合会会议海报](chapters/30.md#wdh-8ab422b14134) | 作品 | 第 30 章 · PDF 17 |
 | [亚历杭德罗·西里奥](chapters/30.md#wdh-e2f7c183e37f) | 人物 | 第 30 章 · PDF 22 |
+| [麦德林美术学院](chapters/30.md#wdh-acd6fd618666) | 机构 | 第 30 章 · PDF 29 |
 | [《精英》](chapters/30.md#wdh-7d6be1687af4) | 出版物 | 第 30 章 · PDF 33 |
+| [德·古鲁萨加](chapters/30.md#wdh-c64e4c9f7195) | 人物 | 第 30 章 · PDF 33 |
+| [爱德华多·弗里亚斯](chapters/30.md#wdh-98883864e368) | 人物 | 第 30 章 · PDF 35 |
 | [《乌拉圭世界》](chapters/30.md#wdh-a6a93ff12a58) | 出版物 | 第 30 章 · PDF 39 |
 | [B-7雪地车](chapters/31.md#wdh-ca0ac3016664) | 作品 | 第 31 章 · PDF 15 |
 | [第一届澳大利亚妇女作品展览会](chapters/31.md#wdh-8ea0f25221c6) | 事件 | 第 31 章 · PDF 33 |
+| [1924年温布利大英帝国展览](chapters/31.md#wdh-d4f7154333ca) | 事件 | 第 31 章 · PDF 49 |
+| [凯末尔·阿塔图尔克](chapters/32.md#wdh-a85af7982260) | 人物 | 第 32 章 · PDF 3 |
+| [埃及航空海报](chapters/32.md#wdh-cfd6d9b10b26) | 作品 | 第 32 章 · PDF 17 |
 | [贝扎雷工艺美术学校](chapters/32.md#wdh-8a8e6535e966) | 机构 | 第 32 章 · PDF 27 |
 | [哈伊姆字体](chapters/32.md#wdh-8e41799c5d09) | 作品 | 第 32 章 · PDF 56 |
 | [《今日伊朗》](chapters/32.md#wdh-8770474c9781) | 出版物 | 第 32 章 · PDF 70 |
 | [的黎波里贸易展览会](chapters/33.md#wdh-dcbcb72e6622) | 事件 | 第 33 章 · PDF 16 |
+| [阳光肥皂广告](chapters/33.md#wdh-7f83f8fc9779) | 作品 | 第 33 章 · PDF 36 |
 | [印度土布（Khadi）](chapters/34.md#wdh-ae82e5c31ef1) | 术语 | 第 34 章 · PDF 10 |
 | [印度国民大会党](chapters/34.md#wdh-985bd1c5033e) | 机构 | 第 34 章 · PDF 12 |
 | [先施百货公司](chapters/35.md#wdh-19e831104ce8) | 机构 | 第 35 章 · PDF 7 |
+| [上海汇明电筒电池厂月份牌](chapters/35.md#wdh-bb63f21aead0) | 作品 | 第 35 章 · PDF 11 |
 | [朱拉隆功](chapters/35.md#wdh-92c70467d723) | 人物 | 第 35 章 · PDF 22 |
+| [三越百货](chapters/36.md#wdh-65c439654890) | 机构 | 第 36 章 · PDF 10 |
 | [柳宗悦](chapters/36.md#wdh-84a2db870bb3) | 人物 | 第 36 章 · PDF 12 |
+| [麒麟啤酒海报](chapters/36.md#wdh-925fd3c48f47) | 作品 | 第 36 章 · PDF 23 |
+| [竹躺椅](chapters/37.md#wdh-1b0bb419acdf) | 作品 | 第 37 章 · PDF 32 |
+| [高尔文无线电](chapters/37.md#wdh-06f86705e018) | 作品 | 第 37 章 · PDF 40 |
+| [胶合板医疗夹板](chapters/37.md#wdh-66594b112a87) | 作品 | 第 37 章 · PDF 41 |
 | [科学研究与发展办公室](chapters/37.md#wdh-31fff39c37b5) | 机构 | 第 37 章 · PDF 42 |
 | [救亡漫画协会](chapters/37.md#wdh-747a8ab1c102) | 机构 | 第 37 章 · PDF 68 |
 
