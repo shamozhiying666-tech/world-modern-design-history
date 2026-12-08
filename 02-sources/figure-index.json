@@ -5,8 +5,8 @@
     "chapters": 37,
     "chapter_pdf_pages": 1573,
     "by_status": {
-      "visually_confirmed": 41,
-      "caption_indexed": 640,
+      "visually_confirmed": 60,
+      "caption_indexed": 621,
       "body_reference_only": 30,
       "sequence_gap_unconfirmed": 2
     },
@@ -245,7 +245,7 @@
         },
         {
           "figure_id": "2.04",
-          "status": "caption_indexed",
+          "status": "visually_confirmed",
           "caption_pdf_page": 6,
           "caption_print_page": 46,
           "body_reference_pdf_pages": [
@@ -256,20 +256,21 @@
               "pdf_page": 6,
               "signals": [
                 "caption_layout_strict",
-                "caption_raw_strict"
+                "caption_raw_strict",
+                "caption_visual:左栏上"
               ]
             }
           ],
           "public_image_included": true,
-          "visual_position": null,
-          "editorial_note": null,
+          "visual_position": "左栏上",
+          "editorial_note": "吕底亚金币；开源馆藏照与原书摄影是同件不同图。仅列原书位置，不转载其扫描图片。",
           "markdown_anchor": "fig-02-04",
           "local_asset": "image-assets/figure-02-04-lydian-gold.jpg",
           "image_relation": "same_object_not_verified_same_photo"
         },
         {
           "figure_id": "2.05",
-          "status": "caption_indexed",
+          "status": "visually_confirmed",
           "caption_pdf_page": 7,
           "caption_print_page": 47,
           "body_reference_pdf_pages": [
@@ -280,18 +281,19 @@
               "pdf_page": 7,
               "signals": [
                 "caption_layout_strict",
-                "caption_raw_strict"
+                "caption_raw_strict",
+                "caption_visual:左栏下"
               ]
             }
           ],
           "public_image_included": false,
-          "visual_position": null,
-          "editorial_note": null,
+          "visual_position": "左栏下",
+          "editorial_note": "雅典浅浮雕，所绘船舶不是腓尼基出土原体。仅列原书位置，不转载其扫描图片。",
           "markdown_anchor": "fig-02-05"
         },
         {
           "figure_id": "2.06",
-          "status": "caption_indexed",
+          "status": "visually_confirmed",
           "caption_pdf_page": 8,
           "caption_print_page": 48,
           "body_reference_pdf_pages": [
@@ -302,13 +304,14 @@
               "pdf_page": 8,
               "signals": [
                 "caption_layout_strict",
-                "caption_raw_strict"
+                "caption_raw_strict",
+                "caption_visual:上跨双栏"
               ]
             }
           ],
           "public_image_included": false,
-          "visual_position": null,
-          "editorial_note": null,
+          "visual_position": "上跨双栏",
+          "editorial_note": "阿希雷姆石棺；图注前10世纪与下方正文前11世纪分存。仅列原书位置，不转载其扫描图片。",
           "markdown_anchor": "fig-02-06"
         },
         {
@@ -1613,7 +1616,7 @@
         },
         {
           "figure_id": "7.04",
-          "status": "caption_indexed",
+          "status": "visually_confirmed",
           "caption_pdf_page": 6,
           "caption_print_page": 164,
           "body_reference_pdf_pages": [
@@ -1624,18 +1627,19 @@
               "pdf_page": 6,
               "signals": [
                 "caption_layout_strict",
-                "caption_raw_strict"
+                "caption_raw_strict",
+                "caption_visual:右栏上"
               ]
             }
           ],
           "public_image_included": false,
-          "visual_position": null,
-          "editorial_note": null,
+          "visual_position": "右栏上",
+          "editorial_note": "玛雅古抄本的图形和记号；不从图鉴定材料。仅列原书位置，不转载其扫描图片。",
           "markdown_anchor": "fig-07-04"
         },
         {
           "figure_id": "7.05",
-          "status": "caption_indexed",
+          "status": "visually_confirmed",
           "caption_pdf_page": 7,
           "caption_print_page": 165,
           "body_reference_pdf_pages": [
@@ -1646,18 +1650,19 @@
               "pdf_page": 7,
               "signals": [
                 "caption_layout_strict",
-                "caption_raw_strict"
+                "caption_raw_strict",
+                "caption_visual:近整页"
               ]
             }
           ],
           "public_image_included": false,
-          "visual_position": null,
-          "editorial_note": null,
+          "visual_position": "近整页",
+          "editorial_note": "《新西班牙风物通志》临摹本，左图框右文字列，不作原件鉴定。仅列原书位置，不转载其扫描图片。",
           "markdown_anchor": "fig-07-05"
         },
         {
           "figure_id": "7.06",
-          "status": "caption_indexed",
+          "status": "visually_confirmed",
           "caption_pdf_page": 8,
           "caption_print_page": 166,
           "body_reference_pdf_pages": [
@@ -1668,13 +1673,14 @@
               "pdf_page": 8,
               "signals": [
                 "caption_layout_strict",
-                "caption_raw_strict"
+                "caption_raw_strict",
+                "caption_visual:近整页"
               ]
             }
           ],
           "public_image_included": false,
-          "visual_position": null,
-          "editorial_note": null,
+          "visual_position": "近整页",
+          "editorial_note": "1540年印刷书页，装饰首字与密排字行可辨；下一页解说印刷事业。仅列原书位置，不转载其扫描图片。",
           "markdown_anchor": "fig-07-06"
         },
         {
@@ -5302,7 +5308,7 @@
         },
         {
           "figure_id": "14.17",
-          "status": "caption_indexed",
+          "status": "visually_confirmed",
           "caption_pdf_page": 30,
           "caption_print_page": 464,
           "body_reference_pdf_pages": [
@@ -5313,18 +5319,19 @@
               "pdf_page": 30,
               "signals": [
                 "caption_layout_strict",
-                "caption_raw_strict"
+                "caption_raw_strict",
+                "caption_visual:左栏中下"
               ]
             }
           ],
           "public_image_included": false,
-          "visual_position": null,
-          "editorial_note": null,
+          "visual_position": "左栏中下",
+          "editorial_note": "1901年新西兰画刊封面，日期与画面栏目分读。仅列原书位置，不转载其扫描图片。",
           "markdown_anchor": "fig-14-17"
         },
         {
           "figure_id": "14.18",
-          "status": "caption_indexed",
+          "status": "visually_confirmed",
           "caption_pdf_page": 31,
           "caption_print_page": 465,
           "body_reference_pdf_pages": [
@@ -5335,13 +5342,14 @@
               "pdf_page": 31,
               "signals": [
                 "caption_layout_strict",
-                "caption_raw_strict"
+                "caption_raw_strict",
+                "caption_visual:近整页、跨栏"
               ]
             }
           ],
           "public_image_included": false,
-          "visual_position": null,
-          "editorial_note": null,
+          "visual_position": "近整页、跨栏",
+          "editorial_note": "1887年 Typo 卷一封面，页上承印/出版字样和馆方来源分别记录。仅列原书位置，不转载其扫描图片。",
           "markdown_anchor": "fig-14-18"
         }
       ],
@@ -8360,7 +8368,7 @@
       "figures": [
         {
           "figure_id": "22.01",
-          "status": "caption_indexed",
+          "status": "visually_confirmed",
           "caption_pdf_page": 5,
           "caption_print_page": 101,
           "body_reference_pdf_pages": [],
@@ -8369,18 +8377,19 @@
               "pdf_page": 5,
               "signals": [
                 "caption_layout_strict",
-                "caption_raw_strict"
+                "caption_raw_strict",
+                "caption_visual:左栏上"
               ]
             }
           ],
           "public_image_included": false,
-          "visual_position": null,
-          "editorial_note": null,
+          "visual_position": "左栏上",
+          "editorial_note": "格鲁特五斗橱；法国大使馆展演空间的卧室语境在正文。仅列原书位置，不转载其扫描图片。",
           "markdown_anchor": "fig-22-01"
         },
         {
           "figure_id": "22.02",
-          "status": "caption_indexed",
+          "status": "visually_confirmed",
           "caption_pdf_page": 5,
           "caption_print_page": 101,
           "body_reference_pdf_pages": [
@@ -8391,18 +8400,19 @@
               "pdf_page": 5,
               "signals": [
                 "caption_layout_strict",
-                "caption_raw_strict"
+                "caption_raw_strict",
+                "caption_visual:右栏上"
               ]
             }
           ],
           "public_image_included": false,
-          "visual_position": null,
-          "editorial_note": null,
+          "visual_position": "右栏上",
+          "editorial_note": "杜南漆艺花瓶，不是邻段描述的吸烟室。仅列原书位置，不转载其扫描图片。",
           "markdown_anchor": "fig-22-02"
         },
         {
           "figure_id": "22.03",
-          "status": "caption_indexed",
+          "status": "visually_confirmed",
           "caption_pdf_page": 6,
           "caption_print_page": 102,
           "body_reference_pdf_pages": [
@@ -8413,18 +8423,19 @@
               "pdf_page": 6,
               "signals": [
                 "caption_layout_strict",
-                "caption_raw_strict"
+                "caption_raw_strict",
+                "caption_visual:左栏上"
               ]
             }
           ],
           "public_image_included": false,
-          "visual_position": null,
-          "editorial_note": null,
+          "visual_position": "左栏上",
+          "editorial_note": "帕图展馆外观，伯纳德雕塑；室内布置不在照片中。仅列原书位置，不转载其扫描图片。",
           "markdown_anchor": "fig-22-03"
         },
         {
           "figure_id": "22.04",
-          "status": "caption_indexed",
+          "status": "visually_confirmed",
           "caption_pdf_page": 6,
           "caption_print_page": 102,
           "body_reference_pdf_pages": [],
@@ -8433,13 +8444,14 @@
               "pdf_page": 6,
               "signals": [
                 "caption_layout_strict",
-                "caption_raw_strict"
+                "caption_raw_strict",
+                "caption_visual:右栏上"
               ]
             }
           ],
           "public_image_included": false,
-          "visual_position": null,
-          "editorial_note": null,
+          "visual_position": "右栏上",
+          "editorial_note": "鲁尔曼橱柜，1919年秋季沙龙，不直接归1925年展馆。仅列原书位置，不转载其扫描图片。",
           "markdown_anchor": "fig-22-04"
         },
         {
@@ -10884,7 +10896,7 @@
         },
         {
           "figure_id": "26.12",
-          "status": "caption_indexed",
+          "status": "visually_confirmed",
           "caption_pdf_page": 17,
           "caption_print_page": 329,
           "body_reference_pdf_pages": [
@@ -10895,18 +10907,19 @@
               "pdf_page": 17,
               "signals": [
                 "caption_layout_strict",
-                "caption_raw_strict"
+                "caption_raw_strict",
+                "caption_visual:左栏下"
               ]
             }
           ],
           "public_image_included": false,
-          "visual_position": null,
-          "editorial_note": null,
+          "visual_position": "左栏下",
+          "editorial_note": "艾诺·阿尔托的螺纹玻璃；不是相邻正文的萨沃伊花瓶。仅列原书位置，不转载其扫描图片。",
           "markdown_anchor": "fig-26-12"
         },
         {
           "figure_id": "26.13",
-          "status": "caption_indexed",
+          "status": "visually_confirmed",
           "caption_pdf_page": 18,
           "caption_print_page": 330,
           "body_reference_pdf_pages": [],
@@ -10915,18 +10928,19 @@
               "pdf_page": 18,
               "signals": [
                 "caption_layout_strict",
-                "caption_raw_strict"
+                "caption_raw_strict",
+                "caption_visual:下部跨双栏"
               ]
             }
           ],
           "public_image_included": false,
-          "visual_position": null,
-          "editorial_note": null,
+          "visual_position": "下部跨双栏",
+          "editorial_note": "斯内尔曼1930年咖啡具；不是同页文字的AH/AR系列。仅列原书位置，不转载其扫描图片。",
           "markdown_anchor": "fig-26-13"
         },
         {
           "figure_id": "26.14",
-          "status": "caption_indexed",
+          "status": "visually_confirmed",
           "caption_pdf_page": 21,
           "caption_print_page": 333,
           "body_reference_pdf_pages": [
@@ -10937,18 +10951,19 @@
               "pdf_page": 21,
               "signals": [
                 "caption_layout_strict",
-                "caption_raw_strict"
+                "caption_raw_strict",
+                "caption_visual:左栏上"
               ]
             }
           ],
           "public_image_included": false,
-          "visual_position": null,
-          "editorial_note": null,
+          "visual_position": "左栏上",
+          "editorial_note": "阿尔瓦三腿堆叠凳；从堆叠照片不能数全每件腿数。仅列原书位置，不转载其扫描图片。",
           "markdown_anchor": "fig-26-14"
         },
         {
           "figure_id": "26.15",
-          "status": "caption_indexed",
+          "status": "visually_confirmed",
           "caption_pdf_page": 22,
           "caption_print_page": 334,
           "body_reference_pdf_pages": [
@@ -10959,13 +10974,14 @@
               "pdf_page": 22,
               "signals": [
                 "caption_layout_strict",
-                "caption_raw_strict"
+                "caption_raw_strict",
+                "caption_visual:左栏上、外伸近页边"
               ]
             }
           ],
           "public_image_included": false,
-          "visual_position": null,
-          "editorial_note": null,
+          "visual_position": "左栏上、外伸近页边",
+          "editorial_note": "拜米欧41号扶手椅，区别于51号和悬臂试验。仅列原书位置，不转载其扫描图片。",
           "markdown_anchor": "fig-26-15"
         },
         {
@@ -15479,7 +15495,7 @@
         },
         {
           "figure_id": "36.02",
-          "status": "caption_indexed",
+          "status": "visually_confirmed",
           "caption_pdf_page": 20,
           "caption_print_page": 900,
           "body_reference_pdf_pages": [],
@@ -15488,18 +15504,19 @@
               "pdf_page": 20,
               "signals": [
                 "caption_layout_strict",
-                "caption_raw_strict"
+                "caption_raw_strict",
+                "caption_visual:左栏上"
               ]
             }
           ],
           "public_image_included": false,
-          "visual_position": null,
-          "editorial_note": null,
+          "visual_position": "左栏上",
+          "editorial_note": "1906年明信片；复制摄影署名不等于平面设计作者。仅列原书位置，不转载其扫描图片。",
           "markdown_anchor": "fig-36-02"
         },
         {
           "figure_id": "36.03",
-          "status": "caption_indexed",
+          "status": "visually_confirmed",
           "caption_pdf_page": 20,
           "caption_print_page": 900,
           "body_reference_pdf_pages": [
@@ -15510,18 +15527,19 @@
               "pdf_page": 20,
               "signals": [
                 "caption_layout_strict",
-                "caption_raw_strict"
+                "caption_raw_strict",
+                "caption_visual:右栏上至中"
               ]
             }
           ],
           "public_image_included": false,
-          "visual_position": null,
-          "editorial_note": null,
+          "visual_position": "右栏上至中",
+          "editorial_note": "藤岛武二为谢野晶子《纠缠的头发》所作封面，不是《晨星》封面。仅列原书位置，不转载其扫描图片。",
           "markdown_anchor": "fig-36-03"
         },
         {
           "figure_id": "36.04",
-          "status": "caption_indexed",
+          "status": "visually_confirmed",
           "caption_pdf_page": 21,
           "caption_print_page": 901,
           "body_reference_pdf_pages": [],
@@ -15530,13 +15548,14 @@
               "pdf_page": 21,
               "signals": [
                 "caption_layout_strict",
-                "caption_raw_strict"
+                "caption_raw_strict",
+                "caption_visual:近整页"
               ]
             }
           ],
           "public_image_included": false,
-          "visual_position": null,
-          "editorial_note": null,
+          "visual_position": "近整页",
+          "editorial_note": "竹久梦二《请爱我》乐谱封面，图注没有创作年。仅列原书位置，不转载其扫描图片。",
           "markdown_anchor": "fig-36-04"
         },
         {
